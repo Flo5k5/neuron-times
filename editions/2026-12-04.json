@@ -1,0 +1,790 @@
+{
+  "schema": "multilingual-v1",
+  "languages": [
+    "fr",
+    "en",
+    "de",
+    "it",
+    "lmo"
+  ],
+  "default_lang": "fr",
+  "edition": {
+    "date_iso": "2026-12-04",
+    "title": {
+      "fr": "The Neuron Times",
+      "en": "The Neuron Times",
+      "de": "The Neuron Times",
+      "it": "The Neuron Times",
+      "lmo": "The Neuron Times"
+    }
+  },
+  "lead": {
+    "paragraphs": [
+      {
+        "fr": "Le 4 décembre 2026, l'équipe Qwen d'Alibaba a publié Qwen4-35B-A3B, un modèle à mélange d'experts (MoE) open-weight disponible sous licence Apache 2.0. Avec seulement 3 milliards de paramètres actifs sur un total de 35 milliards, le modèle supporte nativement un contexte d'un million de tokens et accepte en entrée du texte, des images et des vidéos, selon le <a href=\"https://huggingface.co/blog/qwen4\">blog Hugging Face</a>.",
+        "en": "On December 4, 2026, Alibaba's Qwen team released Qwen4-35B-A3B, an open-weight mixture-of-experts (MoE) model available under the Apache 2.0 license. With only 3 billion active parameters out of a total of 35 billion, the model natively supports a one-million-token context and accepts text, images and videos as input, according to the <a href=\"https://huggingface.co/blog/qwen4\">Hugging Face blog</a>.",
+        "de": "Am 4. Dezember 2026 veröffentlichte das Qwen-Team von Alibaba Qwen4-35B-A3B, ein Open-Weight-Modell mit Mixture-of-Experts (MoE) unter der Apache-2.0-Lizenz. Mit nur 3 Milliarden aktiven Parametern bei insgesamt 35 Milliarden unterstützt das Modell nativ einen Kontext von einer Million Tokens und akzeptiert Texte, Bilder und Videos als Eingabe, so der <a href=\"https://huggingface.co/blog/qwen4\">Hugging-Face-Blog</a>.",
+        "it": "Il 4 dicembre 2026, il team Qwen di Alibaba ha pubblicato Qwen4-35B-A3B, un modello a miscela di esperti (MoE) open-weight disponibile sotto licenza Apache 2.0. Con solo 3 miliardi di parametri attivi su un totale di 35 miliardi, il modello supporta nativamente un contesto di un milione di token e accetta in input testo, immagini e video, secondo il <a href=\"https://huggingface.co/blog/qwen4\">blog Hugging Face</a>.",
+        "lmo": "Le 4 décembre 2026, l'équipe Qwen d'Alibaba a publié Qwen4-35B-A3B, un modèle à mélange d'experts (MoE) open-weight disponible sous licence Apache 2.0. Avec seulement 3 milliards de paramètres actifs sur un total de 35 milliards, le modèle supporte nativement un contexte d'un million de tokens et accepte en entrée du texte, des images et des vidéos, selon le <a href=\"https://huggingface.co/blog/qwen4\">blog Hugging Face</a>."
+      },
+      {
+        "fr": "Selon Artificial Analysis, Qwen4-35B-A3B est le modèle le plus intelligent de moins de 150 milliards de paramètres, surpassant son prédécesseur Qwen3.8-27B sur huit benchmarks tout en coûtant environ six fois moins cher — 0,55 dollar par tâche contre 3,30 dollars, rapporte <a href=\"https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/\">The Decoder</a>. Le modèle est d'ores et déjà disponible sur Ollama, vLLM et SGLang pour une exécution locale.",
+        "en": "According to Artificial Analysis, Qwen4-35B-A3B is the most intelligent model under 150 billion parameters, surpassing its predecessor Qwen3.8-27B on eight benchmarks while costing roughly six times less — $0.55 per task versus $3.30, reports <a href=\"https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/\">The Decoder</a>. The model is already available on Ollama, vLLM and SGLang for local execution.",
+        "de": "Laut Artificial Analysis ist Qwen4-35B-A3B das intelligenteste Modell unter 150 Milliarden Parametern und übertrifft seinen Vorgänger Qwen3.8-27B in acht Benchmarks, während es etwa sechsmal günstiger ist – 0,55 Dollar pro Aufgabe gegenüber 3,30 Dollar, berichtet <a href=\"https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/\">The Decoder</a>. Das Modell ist ab sofort auf Ollama, vLLM und SGLang für die lokale Ausführung verfügbar.",
+        "it": "Secondo Artificial Analysis, Qwen4-35B-A3B è il modello più intelligente al di sotto dei 150 miliardi di parametri, superando il suo predecessore Qwen3.8-27B su otto benchmark pur costando circa sei volte meno — 0,55 dollari per attività contro 3,30 dollari, riporta <a href=\"https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/\">The Decoder</a>. Il modello è già disponibile su Ollama, vLLM e SGLang per l'esecuzione locale.",
+        "lmo": "Selon Artificial Analysis, Qwen4-35B-A3B est le modèle le plus intelligent de moins de 150 milliards de paramètres, surpassant son prédécesseur Qwen3.8-27B sur huit benchmarks tout en coûtant environ six fois moins cher — 0,55 dollar par tâche contre 3,30 dollars, rapporte <a href=\"https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/\">The Decoder</a>. Le modèle est d'ores et déjà disponible sur Ollama, vLLM et SGLang pour une exécution locale."
+      },
+      {
+        "fr": "Cette sortie confirme la stratégie d'Alibaba de démocratiser l'accès à des capacités de pointe : Qwen4-35B-A3B utilise la même architecture que le modèle amiral Qwen4-Max, mais avec un budget de calcul drastiquement réduit. La communauté open-source a immédiatement salué la performance du modèle, qui a atteint la première page de Hacker News avec plus de 740 points de vote en quelques heures, comme le montre <a href=\"https://news.ycombinator.com/item?id=50755448\">la discussion HN</a>.",
+        "en": "This release confirms Alibaba's strategy of democratizing access to cutting-edge capabilities: Qwen4-35B-A3B uses the same architecture as the flagship Qwen4-Max model, but with a drastically reduced compute budget. The open-source community immediately hailed the model's performance, which reached the front page of Hacker News with over 740 upvotes within hours, as shown in <a href=\"https://news.ycombinator.com/item?id=50755448\">the HN discussion</a>.",
+        "de": "Diese Veröffentlichung bestätigt Alibabas Strategie, den Zugang zu Spitzenfähigkeiten zu demokratisieren: Qwen4-35B-A3B nutzt dieselbe Architektur wie das Flaggschiff-Modell Qwen4-Max, jedoch mit einem drastisch reduzierten Rechenbudget. Die Open-Source-Community begrüsste die Leistung des Modells umgehend; es erreichte die Titelseite von Hacker News mit über 740 Punkten innerhalb weniger Stunden, wie die <a href=\"https://news.ycombinator.com/item?id=50755448\">HN-Diskussion</a> zeigt.",
+        "it": "Questa uscita conferma la strategia di Alibaba di democratizzare l'accesso a capacità all'avanguardia: Qwen4-35B-A3B utilizza la stessa architettura del modello ammiraglio Qwen4-Max, ma con un budget di calcolo drasticamente ridotto. La comunità open-source ha immediatamente salutato le prestazioni del modello, che ha raggiunto la prima pagina di Hacker News con oltre 740 punti voto in poche ore, come mostra <a href=\"https://news.ycombinator.com/item?id=50755448\">la discussione HN</a>.",
+        "lmo": "Cette sortie confirme la stratégie d'Alibaba de démocratiser l'accès à des capacités de pointe : Qwen4-35B-A3B utilise la même architecture que le modèle amiral Qwen4-Max, mais avec un budget de calcul drastiquement réduit. La communauté open-source a immédiatement salué la performance du modèle, qui a atteint la première page de Hacker News avec plus de 740 points de vote en quelques heures, comme le montre <a href=\"https://news.ycombinator.com/item?id=50755448\">la discussion HN</a>."
+      }
+    ],
+    "urls": [
+      "https://huggingface.co/blog/qwen4",
+      "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "https://news.ycombinator.com/item?id=50755448",
+      "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
+    ],
+    "kicker": {
+      "fr": "Modèles Ouverts",
+      "en": "Open Models",
+      "de": "Offene Modelle",
+      "it": "Modelli Aperti",
+      "lmo": "Modèles Ouverts"
+    },
+    "headline": {
+      "fr": "Alibaba dévoile Qwen4-35B-A3B, un modèle MoE ouvert qui rivalise avec les poids lourds pour une fraction du coût",
+      "en": "Alibaba unveils Qwen4-35B-A3B, an open MoE model that rivals heavyweights for a fraction of the cost",
+      "de": "Alibaba enthüllt Qwen4-35B-A3B – ein offenes MoE-Modell, das für einen Bruchteil der Kosten mit den Schwergewichten mithält",
+      "it": "Alibaba svela Qwen4-35B-A3B, un modello MoE aperto che compete con i colossi a una frazione del costo",
+      "lmo": "Alibaba dévoile Qwen4-35B-A3B, un modèle MoE ouvert qui rivalise avec les poids lourds pour une fraction du coût"
+    },
+    "subdeck": {
+      "fr": "Avec 3 milliards de paramètres actifs sur 35 milliards, le nouveau modèle d'Alibaba supporte un contexte d'un million de tokens et traite texte, image et vidéo — le tout sous licence Apache 2.0.",
+      "en": "With 3 billion active parameters out of 35 billion, Alibaba's new model supports a one-million-token context and processes text, image and video — all under Apache 2.0 license.",
+      "de": "Mit 3 Milliarden aktiven Parametern bei insgesamt 35 Milliarden unterstützt Alibabas neues Modell einen Kontext von einer Million Tokens und verarbeitet Text, Bild und Video – alles unter der Apache-2.0-Lizenz.",
+      "it": "Con 3 miliardi di parametri attivi su 35 miliardi, il nuovo modello di Alibaba supporta un contesto di un milione di token e gestisce testo, immagini e video — il tutto sotto licenza Apache 2.0.",
+      "lmo": "Avec 3 milliards de paramètres actifs sur 35 milliards, le nouveau modèle d'Alibaba supporte un contexte d'un million de tokens et traite texte, image et vidéo — le tout sous licence Apache 2.0."
+    }
+  },
+  "sidebar": [
+    {
+      "headline": {
+        "fr": "Google publie MedGemma 2, un modèle médical ouvert qui fonctionne hors ligne sur téléphone",
+        "en": "Google releases MedGemma 2, an open medical model that runs offline on phones",
+        "de": "Google veröffentlicht MedGemma 2 – ein offenes medizinisches Modell, das offline auf dem Telefon läuft",
+        "it": "Google pubblica MedGemma 2, un modello medico aperto che funziona offline sul telefono",
+        "lmo": "Google publie MedGemma 2, un modèle médical ouvert qui fonctionne hors ligne sur téléphone"
+      },
+      "body": {
+        "fr": "Google a dévoilé MedGemma 2, un modèle d'IA médical open-weight bâti sur Gemma 4. La version 26B MoE atteint un score de 86,3 sur le benchmark MedAgentBench, tandis que la variante E4B, plus légère, fonctionne entièrement hors ligne sur téléphones, tablettes et ordinateurs portables, selon <a href=\"https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/\">MarkTechPost</a>. Aucun des deux modèles n'atteint les performances des modèles frontière comme Claude Opus 5, mais leur capacité à fonctionner localement les rend adaptés aux environnements cliniques sensibles, rapporte <a href=\"https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/\">The Decoder</a>.",
+        "en": "Google has unveiled MedGemma 2, an open-weight medical AI model built on Gemma 4. The 26B MoE version achieves a score of 86.3 on the MedAgentBench benchmark, while the lighter E4B variant runs entirely offline on phones, tablets and laptops, according to <a href=\"https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/\">MarkTechPost</a>. Neither model matches the performance of frontier models like Claude Opus 5, but their ability to run locally makes them suitable for sensitive clinical environments, reports <a href=\"https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/\">The Decoder</a>.",
+        "de": "Google hat MedGemma 2 vorgestellt, ein Open-Weight-KI-Modell für medizinische Anwendungen, das auf Gemma 4 basiert. Die 26B-MoE-Version erreicht einen Wert von 86,3 im MedAgentBench, während die leichtere Variante E4B vollständig offline auf Telefonen, Tablets und Laptops läuft, so <a href=\"https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/\">MarkTechPost</a>. Keines der beiden Modelle erreicht die Leistung von Frontier-Modellen wie Claude Opus 5, aber ihre Fähigkeit, lokal zu laufen, macht sie für sensible klinische Umgebungen geeignet, berichtet <a href=\"https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/\">The Decoder</a>.",
+        "it": "Google ha svelato MedGemma 2, un modello di IA medica open-weight basato su Gemma 4. La versione 26B MoE raggiunge un punteggio di 86,3 sul benchmark MedAgentBench, mentre la variante E4B, più leggera, funziona interamente offline su telefoni, tablet e computer portatili, secondo <a href=\"https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/\">MarkTechPost</a>. Nessuno dei due modelli raggiunge le prestazioni dei modelli frontiera come Claude Opus 5, ma la loro capacità di funzionare localmente li rende adatti agli ambienti clinici sensibili, riporta <a href=\"https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/\">The Decoder</a>.",
+        "lmo": "Google a dévoilé MedGemma 2, un modèle d'IA médical open-weight bâti sur Gemma 4. La version 26B MoE atteint un score de 86,3 sur le benchmark MedAgentBench, tandis que la variante E4B, plus légère, fonctionne entièrement hors ligne sur téléphones, tablettes et ordinateurs portables, selon <a href=\"https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/\">MarkTechPost</a>. Aucun des deux modèles n'atteint les performances des modèles frontière comme Claude Opus 5, mais leur capacité à fonctionner localement les rend adaptés aux environnements cliniques sensibles, rapporte <a href=\"https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/\">The Decoder</a>."
+      },
+      "tag": {
+        "fr": "Santé",
+        "en": "health",
+        "de": "Gesundheit",
+        "it": "Salute",
+        "lmo": "Santé"
+      },
+      "wire": {
+        "fr": "From the Wires — 2026-12-04",
+        "en": "From the Wires — 2026-12-04",
+        "de": "From the Wires – 04.12.2026",
+        "it": "Dalle agenzie — 2026-12-04",
+        "lmo": "From the Wires — 2026-12-04"
+      },
+      "urls": [
+        "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+        "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/"
+      ]
+    },
+    {
+      "headline": {
+        "fr": "Google lance Pillowfort, un outil de création de jeux par IA générative",
+        "en": "Google launches Pillowfort, a generative AI game creation tool",
+        "de": "Google lanciert Pillowfort – ein Tool zur Spieleentwicklung mit generativer KI",
+        "it": "Google lancia Pillowfort, uno strumento di creazione di giochi con IA generativa",
+        "lmo": "Google lance Pillowfort, un outil de création de jeux par IA générative"
+      },
+      "body": {
+        "fr": "Google a présenté Pillowfort, un outil expérimental de création de jeux vidéo propulsé par la famille de modèles Gemini 4. L'outil permet de construire, itérer et publier des jeux 2D et 3D en « co-création avec l'IA », selon <a href=\"https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming\">The Verge</a>. Des studios comme Ustwo participent déjà au programme expérimental.",
+        "en": "Google has introduced Pillowfort, an experimental video game creation tool powered by the Gemini 4 model family. The tool allows users to build, iterate and publish 2D and 3D games through \"co-creation with AI,\" according to <a href=\"https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming\">The Verge</a>. Studios like Ustwo are already participating in the experimental program.",
+        "de": "Google hat Pillowfort vorgestellt, ein experimentelles Tool zur Videospielentwicklung, das von der Gemini-4-Modellfamilie angetrieben wird. Das Tool ermöglicht es, 2D- und 3D-Spiele in «Ko-Kreation mit KI» zu bauen, zu iterieren und zu veröffentlichen, so <a href=\"https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming\">The Verge</a>. Studios wie Ustwo nehmen bereits am experimentellen Programm teil.",
+        "it": "Google ha presentato Pillowfort, uno strumento sperimentale di creazione di videogiochi alimentato dalla famiglia di modelli Gemini 4. Lo strumento permette di costruire, iterare e pubblicare giochi 2D e 3D in «co-creazione con l'IA», secondo <a href=\"https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming\">The Verge</a>. Studi come Ustwo partecipano già al programma sperimentale.",
+        "lmo": "Google a présenté Pillowfort, un outil expérimental de création de jeux vidéo propulsé par la famille de modèles Gemini 4. L'outil permet de construire, itérer et publier des jeux 2D et 3D en « co-création avec l'IA », selon <a href=\"https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming\">The Verge</a>. Des studios comme Ustwo participent déjà au programme expérimental."
+      },
+      "tag": {
+        "fr": "Création",
+        "en": "creation",
+        "de": "Kreation",
+        "it": "Creazione",
+        "lmo": "Création"
+      },
+      "wire": {
+        "fr": "From the Wires — 2026-12-03",
+        "en": "From the Wires — 2026-12-03",
+        "de": "From the Wires – 03.12.2026",
+        "it": "Dalle agenzie — 2026-12-03",
+        "lmo": "From the Wires — 2026-12-03"
+      },
+      "urls": [
+        "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+      ]
+    },
+    {
+      "headline": {
+        "fr": "Black Forest Labs dévoile Flux 3.1, sa nouvelle génération de modèles de génération d'images",
+        "en": "Black Forest Labs unveils Flux 3.1, its next-generation image generation model",
+        "de": "Black Forest Labs enthüllt Flux 3.1 – die nächste Generation von Bildgenerierungsmodellen",
+        "it": "Black Forest Labs svela Flux 3.1, la sua nuova generazione di modelli di generazione di immagini",
+        "lmo": "Black Forest Labs dévoile Flux 3.1, sa nouvelle génération de modèles de génération d'images"
+      },
+      "body": {
+        "fr": "Black Forest Labs a publié Flux 3.1, la dernière version de son modèle de génération d'images. L'annonce a suscité un vif intérêt sur Hacker News, recueillant 157 points et 49 commentaires, comme en témoigne <a href=\"https://news.ycombinator.com/item?id=50750293\">la discussion</a>. Les détails techniques complets sont disponibles sur <a href=\"https://bfl.ai/blog/flux-3-1\">le blog de BFL</a>.",
+        "en": "Black Forest Labs has released Flux 3.1, the latest version of its image generation model. The announcement sparked keen interest on Hacker News, garnering 157 points and 49 comments, as seen in <a href=\"https://news.ycombinator.com/item?id=50750293\">the discussion</a>. Full technical details are available on <a href=\"https://bfl.ai/blog/flux-3-1\">BFL's blog</a>.",
+        "de": "Black Forest Labs hat Flux 3.1 veröffentlicht, die neueste Version seines Bildgenerierungsmodells. Die Ankündigung stiess auf Hacker News auf grosses Interesse und erzielte 157 Punkte und 49 Kommentare, wie die <a href=\"https://news.ycombinator.com/item?id=50750293\">Diskussion</a> zeigt. Die vollständigen technischen Details sind auf <a href=\"https://bfl.ai/blog/flux-3-1\">dem BFL-Blog</a> verfügbar.",
+        "it": "Black Forest Labs ha pubblicato Flux 3.1, l'ultima versione del suo modello di generazione di immagini. L'annuncio ha suscitato un vivo interesse su Hacker News, raccogliendo 157 punti e 49 commenti, come testimonia <a href=\"https://news.ycombinator.com/item?id=50750293\">la discussione</a>. I dettagli tecnici completi sono disponibili su <a href=\"https://bfl.ai/blog/flux-3-1\">il blog di BFL</a>.",
+        "lmo": "Black Forest Labs a publié Flux 3.1, la dernière version de son modèle de génération d'images. L'annonce a suscité un vif intérêt sur Hacker News, recueillant 157 points et 49 commentaires, comme en témoigne <a href=\"https://news.ycombinator.com/item?id=50750293\">la discussion</a>. Les détails techniques complets sont disponibles sur <a href=\"https://bfl.ai/blog/flux-3-1\">le blog de BFL</a>."
+      },
+      "tag": {
+        "fr": "Image",
+        "en": "image",
+        "de": "Bild",
+        "it": "Immagine",
+        "lmo": "Image"
+      },
+      "wire": {
+        "fr": "From the Wires — 2026-12-03",
+        "en": "From the Wires — 2026-12-03",
+        "de": "From the Wires – 03.12.2026",
+        "it": "Dalle agenzie — 2026-12-03",
+        "lmo": "From the Wires — 2026-12-03"
+      },
+      "urls": [
+        "https://bfl.ai/blog/flux-3-1",
+        "https://news.ycombinator.com/item?id=50750293"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "label": {
+        "fr": "À la Une",
+        "en": "Front Page",
+        "de": "Titelgeschichte",
+        "it": "In Primo Piano",
+        "lmo": "À la Une"
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Nouveaux modèles",
+            "en": "New Models",
+            "de": "Neue Modelle",
+            "it": "Nuovi modelli",
+            "lmo": "Nouveaux modèles"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "Ai2 dévoile Molmo 3, un modèle vision-langage ouvert avec compréhension 3D",
+                "en": "Ai2 unveils Molmo 3, an open vision-language model with 3D understanding",
+                "de": "Ai2 enthüllt Molmo 3 – ein offenes Vision-Language-Modell mit 3D-Verständnis",
+                "it": "Ai2 svela Molmo 3, un modello visione-linguaggio aperto con comprensione 3D",
+                "lmo": "Ai2 dévoile Molmo 3, un modèle vision-langage ouvert avec compréhension 3D"
+              },
+              "body": {
+                "fr": "L'Allen Institute for AI (Ai2) a publié Molmo 3, un modèle vision-langage ouvert qui intègre pour la première fois une compréhension tridimensionnelle et un ancrage spatial (grounding). Le modèle est disponible sur Hugging Face, comme l'annonce <a href=\"https://huggingface.co/blog/allenai/molmo3\">le blog d'Ai2</a>. Molmo 3 succède à MolmoWeb 2, dévoilé la veille, et étend les capacités des modèles ouverts vers la perception 3D.",
+                "en": "The Allen Institute for AI (Ai2) has released Molmo 3, an open vision-language model that integrates three-dimensional understanding and spatial grounding for the first time. The model is available on Hugging Face, as announced on <a href=\"https://huggingface.co/blog/allenai/molmo3\">Ai2's blog</a>. Molmo 3 succeeds MolmoWeb 2, unveiled the day before, and extends the capabilities of open models toward 3D perception.",
+                "de": "Das Allen Institute for AI (Ai2) hat Molmo 3 veröffentlicht, ein offenes Vision-Language-Modell, das erstmals dreidimensionales Verständnis und räumliche Verankerung (Grounding) integriert. Das Modell ist auf Hugging Face verfügbar, wie <a href=\"https://huggingface.co/blog/allenai/molmo3\">der Ai2-Blog</a> ankündigt. Molmo 3 ist der Nachfolger von MolmoWeb 2, das am Vortag vorgestellt wurde, und erweitert die Fähigkeiten offener Modelle in Richtung 3D-Wahrnehmung.",
+                "it": "L'Allen Institute for AI (Ai2) ha pubblicato Molmo 3, un modello visione-linguaggio aperto che integra per la prima volta una comprensione tridimensionale e un ancoraggio spaziale (grounding). Il modello è disponibile su Hugging Face, come annuncia <a href=\"https://huggingface.co/blog/allenai/molmo3\">il blog di Ai2</a>. Molmo 3 succede a MolmoWeb 2, svelato il giorno precedente, ed estende le capacità dei modelli aperti verso la percezione 3D.",
+                "lmo": "L'Allen Institute for AI (Ai2) a publié Molmo 3, un modèle vision-langage ouvert qui intègre pour la première fois une compréhension tridimensionnelle et un ancrage spatial (grounding). Le modèle est disponible sur Hugging Face, comme l'annonce <a href=\"https://huggingface.co/blog/allenai/molmo3\">le blog d'Ai2</a>. Molmo 3 succède à MolmoWeb 2, dévoilé la veille, et étend les capacités des modèles ouverts vers la perception 3D."
+              },
+              "kicker": {
+                "fr": "Open-source",
+                "en": "Open-source",
+                "de": "Open-Source",
+                "it": "Open-source",
+                "lmo": "Open-source"
+              },
+              "urls": [
+                "https://huggingface.co/blog/allenai/molmo3"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "VisionPsy2 repousse la frontière des modèles vision-langage sous 1 milliard de paramètres",
+                "en": "VisionPsy2 pushes the frontier of vision-language models under 1 billion parameters",
+                "de": "VisionPsy2 verschiebt die Grenzen von Vision-Language-Modellen unter 1 Milliarde Parametern",
+                "it": "VisionPsy2 spinge oltre il confine dei modelli visione-linguaggio sotto 1 miliardo di parametri",
+                "lmo": "VisionPsy2 repousse la frontière des modèles vision-langage sous 1 milliard de paramètres"
+              },
+              "body": {
+                "fr": "L'équipe QVAC a publié VisionPsy2, un modèle vision-langage de moins d'un milliard de paramètres conçu pour l'inférence sur appareil. Le modèle atteint des performances de pointe dans sa catégorie, selon <a href=\"https://huggingface.co/blog/qvac/visionpsy2-blog\">le billet technique sur Hugging Face</a>.",
+                "en": "The QVAC team has released VisionPsy2, a vision-language model with fewer than one billion parameters designed for on-device inference. The model achieves state-of-the-art performance in its category, according to <a href=\"https://huggingface.co/blog/qvac/visionpsy2-blog\">the technical post on Hugging Face</a>.",
+                "de": "Das QVAC-Team hat VisionPsy2 veröffentlicht, ein Vision-Language-Modell mit weniger als einer Milliarde Parametern, das für die Inferenz auf dem Gerät konzipiert ist. Das Modell erzielt Spitzenleistungen in seiner Kategorie, so <a href=\"https://huggingface.co/blog/qvac/visionpsy2-blog\">der technische Beitrag auf Hugging Face</a>.",
+                "it": "Il team QVAC ha pubblicato VisionPsy2, un modello visione-linguaggio di meno di un miliardo di parametri progettato per l'inferenza su dispositivo. Il modello raggiunge prestazioni all'avanguardia nella sua categoria, secondo <a href=\"https://huggingface.co/blog/qvac/visionpsy2-blog\">il post tecnico su Hugging Face</a>.",
+                "lmo": "L'équipe QVAC a publié VisionPsy2, un modèle vision-langage de moins d'un milliard de paramètres conçu pour l'inférence sur appareil. Le modèle atteint des performances de pointe dans sa catégorie, selon <a href=\"https://huggingface.co/blog/qvac/visionpsy2-blog\">le billet technique sur Hugging Face</a>."
+              },
+              "kicker": {
+                "fr": "Optimisation",
+                "en": "Optimization",
+                "de": "Optimierung",
+                "it": "Ottimizzazione",
+                "lmo": "Optimisation"
+              },
+              "urls": [
+                "https://huggingface.co/blog/qvac/visionpsy2-blog"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Partenariats & Plateformes",
+            "en": "Partnerships & Platforms",
+            "de": "Partnerschaften & Plattformen",
+            "it": "Partnership e Piattaforme",
+            "lmo": "Partenariats & Plateformes"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "OpenAI et Intuit lancent NightFalcon, un agent de cybersécurité pour les workflows complexes",
+                "en": "OpenAI and Intuit launch NightFalcon, a cybersecurity agent for complex workflows",
+                "de": "OpenAI und Intuit lancieren NightFalcon – einen Cybersicherheits-Agenten für komplexe Workflows",
+                "it": "OpenAI e Intuit lanciano NightFalcon, un agente di cybersicurezza per flussi di lavoro complessi",
+                "lmo": "OpenAI et Intuit lancent NightFalcon, un agent de cybersécurité pour les workflows complexes"
+              },
+              "body": {
+                "fr": "OpenAI a annoncé un partenariat avec Intuit pour développer NightFalcon, un agent de cybersécurité qui combine le contexte métier d'Intuit avec les capacités cyber d'OpenAI pour automatiser les investigations et guider la remédiation, selon <a href=\"https://openai.com/business/customer-stories/intuit\">l'étude de cas publiée par OpenAI</a> le 3 décembre 2026.",
+                "en": "OpenAI has announced a partnership with Intuit to develop NightFalcon, a cybersecurity agent that combines Intuit's business context with OpenAI's cyber capabilities to automate investigations and guide remediation, according to <a href=\"https://openai.com/business/customer-stories/intuit\">the case study published by OpenAI</a> on December 3, 2026.",
+                "de": "OpenAI hat eine Partnerschaft mit Intuit zur Entwicklung von NightFalcon angekündigt, einem Cybersicherheits-Agenten, der den Geschäftskontext von Intuit mit den Cyber-Fähigkeiten von OpenAI kombiniert, um Untersuchungen zu automatisieren und die Behebung zu leiten, so <a href=\"https://openai.com/business/customer-stories/intuit\">die von OpenAI veröffentlichte Fallstudie</a> vom 3. Dezember 2026.",
+                "it": "OpenAI ha annunciato una partnership con Intuit per sviluppare NightFalcon, un agente di cybersicurezza che combina il contesto aziendale di Intuit con le capacità cyber di OpenAI per automatizzare le indagini e guidare la remediation, secondo <a href=\"https://openai.com/business/customer-stories/intuit\">il case study pubblicato da OpenAI</a> il 3 dicembre 2026.",
+                "lmo": "OpenAI a annoncé un partenariat avec Intuit pour développer NightFalcon, un agent de cybersécurité qui combine le contexte métier d'Intuit avec les capacités cyber d'OpenAI pour automatiser les investigations et guider la remédiation, selon <a href=\"https://openai.com/business/customer-stories/intuit\">l'étude de cas publiée par OpenAI</a> le 3 décembre 2026."
+              },
+              "kicker": {
+                "fr": "Partenariat",
+                "en": "Partnership",
+                "de": "Partnerschaft",
+                "it": "Partnership",
+                "lmo": "Partenariat"
+              },
+              "urls": [
+                "https://openai.com/business/customer-stories/intuit"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "Le cabinet Pillsbury repense l'accès à sa connaissance juridique avec l'IA",
+                "en": "Law firm Pillsbury reimagines access to its legal knowledge with AI",
+                "de": "Die Kanzlei Pillsbury gestaltet den Zugang zu juristischem Wissen mit KI neu",
+                "it": "Lo studio Pillsbury ripensa l'accesso alla propria conoscenza giuridica con l'IA",
+                "lmo": "Le cabinet Pillsbury repense l'accès à sa connaissance juridique avec l'IA"
+              },
+              "body": {
+                "fr": "Le cabinet d'avocats Pillsbury utilise l'IA pour aider ses juristes à exploiter les travaux antérieurs du cabinet tout en conservant le jugement juridique humain, détaille <a href=\"https://openai.com/business/customer-stories/pillsbury\">l'étude de cas OpenAI</a> publiée le 3 décembre 2026.",
+                "en": "The law firm Pillsbury is using AI to help its lawyers leverage the firm's prior work while retaining human legal judgment, details <a href=\"https://openai.com/business/customer-stories/pillsbury\">the OpenAI case study</a> published on December 3, 2026.",
+                "de": "Die Anwaltskanzlei Pillsbury nutzt KI, um ihren Juristen zu helfen, auf frühere Arbeiten der Kanzlei zuzugreifen, während das menschliche juristische Urteilsvermögen erhalten bleibt, so <a href=\"https://openai.com/business/customer-stories/pillsbury\">die OpenAI-Fallstudie</a> vom 3. Dezember 2026.",
+                "it": "Lo studio legale Pillsbury utilizza l'IA per aiutare i propri giuristi a sfruttare i lavori precedenti dello studio, mantenendo al contempo il giudizio giuridico umano, dettaglia <a href=\"https://openai.com/business/customer-stories/pillsbury\">il case study OpenAI</a> pubblicato il 3 dicembre 2026.",
+                "lmo": "Le cabinet d'avocats Pillsbury utilise l'IA pour aider ses juristes à exploiter les travaux antérieurs du cabinet tout en conservant le jugement juridique humain, détaille <a href=\"https://openai.com/business/customer-stories/pillsbury\">l'étude de cas OpenAI</a> publiée le 3 décembre 2026."
+              },
+              "kicker": {
+                "fr": "Cas d'usage",
+                "en": "Use Case",
+                "de": "Anwendungsfall",
+                "it": "Caso d'uso",
+                "lmo": "Cas d'usage"
+              },
+              "urls": [
+                "https://openai.com/business/customer-stories/pillsbury"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": {
+        "fr": "Le Cahier Technique",
+        "en": "Tech Notebook",
+        "de": "Das Technische Blatt",
+        "it": "Il Quaderno Tecnico",
+        "lmo": "Le Cahier Technique"
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "CLI & Harnesses",
+            "en": "CLI & Harnesses",
+            "de": "CLI & Harnesses",
+            "it": "CLI e Harnesses",
+            "lmo": "CLI & Harnesses"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "Codex CLI 0.176.0-alpha : OpenAI déploie le chat Cloud et le centre de commande des tâches",
+                "en": "Codex CLI 0.176.0-alpha: OpenAI rolls out Cloud chat and Agent Command Center",
+                "de": "Codex CLI 0.176.0-alpha: OpenAI führt Cloud-Chat und Aufgaben-Kommandozentrale ein",
+                "it": "Codex CLI 0.176.0-alpha: OpenAI implementa la chat Cloud e il centro di comando dei task",
+                "lmo": "Codex CLI 0.176.0-alpha : OpenAI déploie le chat Cloud et le centre de commande des tâches"
+              },
+              "body": {
+                "fr": "OpenAI a publié une série de versions alpha de Codex CLI (0.176.0-alpha.1 à .6) le 4 décembre 2026, introduisant le chat Cloud avec les commandes <code>codex --cloud</code> et <code>codex resume --cloud</code>, la sélection d'environnement avec <code>--env</code>, et un centre de commande des agents (Agent Command Center) permettant de parcourir les tâches locales et Cloud connectées, détaille <a href=\"https://github.com/openai/codex/releases/tag/rust-v0.174.0\">la note de version 0.174.0</a>.",
+                "en": "OpenAI released a series of alpha versions of Codex CLI (0.176.0-alpha.1 through .6) on December 4, 2026, introducing Cloud chat with the <code>codex --cloud</code> and <code>codex resume --cloud</code> commands, environment selection with <code>--env</code>, and an Agent Command Center for browsing local and Cloud-connected tasks, details <a href=\"https://github.com/openai/codex/releases/tag/rust-v0.174.0\">the release notes for version 0.174.0</a>.",
+                "de": "OpenAI hat am 4. Dezember 2026 eine Reihe von Alpha-Versionen von Codex CLI (0.176.0-alpha.1 bis .6) veröffentlicht, die Cloud-Chat mit den Befehlen <code>codex --cloud</code> und <code>codex resume --cloud</code>, die Umgebungsauswahl mit <code>--env</code> sowie eine Agenten-Kommandozentrale (Agent Command Center) zum Durchsuchen lokaler und verbundener Cloud-Aufgaben einführen, so <a href=\"https://github.com/openai/codex/releases/tag/rust-v0.174.0\">der Versionshinweis 0.174.0</a>.",
+                "it": "OpenAI ha pubblicato una serie di versioni alpha di Codex CLI (0.176.0-alpha.1 a .6) il 4 dicembre 2026, introducendo la chat Cloud con i comandi <code>codex --cloud</code> e <code>codex resume --cloud</code>, la selezione dell'ambiente con <code>--env</code>, e un centro di comando degli agenti (Agent Command Center) che permette di navigare tra i task locali e Cloud connessi, dettaglia <a href=\"https://github.com/openai/codex/releases/tag/rust-v0.174.0\">la nota di rilascio 0.174.0</a>.",
+                "lmo": "OpenAI a publié une série de versions alpha de Codex CLI (0.176.0-alpha.1 à .6) le 4 décembre 2026, introduisant le chat Cloud avec les commandes <code>codex --cloud</code> et <code>codex resume --cloud</code>, la sélection d'environnement avec <code>--env</code>, et un centre de commande des agents (Agent Command Center) permettant de parcourir les tâches locales et Cloud connectées, détaille <a href=\"https://github.com/openai/codex/releases/tag/rust-v0.174.0\">la note de version 0.174.0</a>."
+              },
+              "kicker": {
+                "fr": "Mise à jour",
+                "en": "Update",
+                "de": "Update",
+                "it": "Aggiornamento",
+                "lmo": "Mise à jour"
+              },
+              "urls": [
+                "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "Gemini CLI v0.73.0-nightly améliore la gestion des sessions et la sécurité",
+                "en": "Gemini CLI v0.73.0-nightly improves session management and security",
+                "de": "Gemini CLI v0.73.0-nightly verbessert Sitzungsverwaltung und Sicherheit",
+                "it": "Gemini CLI v0.73.0-nightly migliora la gestione delle sessioni e la sicurezza",
+                "lmo": "Gemini CLI v0.73.0-nightly améliore la gestion des sessions et la sécurité"
+              },
+              "body": {
+                "fr": "Google a publié deux nightly builds de Gemini CLI (v0.73.0-nightly) les 3 et 4 décembre 2026. La version du 3 décembre corrige un problème de timeout pour la recherche web et arrête les tentatives en cas d'abandon, selon <a href=\"https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a\">les notes de version</a>.",
+                "en": "Google released two nightly builds of Gemini CLI (v0.73.0-nightly) on December 3 and 4, 2026. The December 3 version fixes a timeout issue for web search and stops retries on abandonment, according to <a href=\"https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a\">the release notes</a>.",
+                "de": "Google hat am 3. und 4. Dezember 2026 zwei Nightly-Builds von Gemini CLI (v0.73.0-nightly) veröffentlicht. Die Version vom 3. Dezember behebt ein Timeout-Problem bei der Websuche und bricht Versuche bei Abbruch ab, so <a href=\"https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a\">die Versionshinweise</a>.",
+                "it": "Google ha pubblicato due nightly build di Gemini CLI (v0.73.0-nightly) il 3 e 4 dicembre 2026. La versione del 3 dicembre corregge un problema di timeout per la ricerca web e interrompe i tentativi in caso di abbandono, secondo <a href=\"https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a\">le note di rilascio</a>.",
+                "lmo": "Google a publié deux nightly builds de Gemini CLI (v0.73.0-nightly) les 3 et 4 décembre 2026. La version du 3 décembre corrige un problème de timeout pour la recherche web et arrête les tentatives en cas d'abandon, selon <a href=\"https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a\">les notes de version</a>."
+              },
+              "kicker": {
+                "fr": "Mise à jour",
+                "en": "Update",
+                "de": "Update",
+                "it": "Aggiornamento",
+                "lmo": "Mise à jour"
+              },
+              "urls": [
+                "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Moteurs & Infra",
+            "en": "Engines & Infra",
+            "de": "Engines & Infrastruktur",
+            "it": "Motori e Infrastruttura",
+            "lmo": "Moteurs & Infra"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "llama.cpp v1.1.1 accueille Qwen4-35B-A3B et Amazon Ergo",
+                "en": "llama.cpp v1.1.1 welcomes Qwen4-35B-A3B and Amazon Ergo",
+                "de": "llama.cpp v1.1.1 begrüsst Qwen4-35B-A3B und Amazon Ergo",
+                "it": "llama.cpp v1.1.1 accoglie Qwen4-35B-A3B e Amazon Ergo",
+                "lmo": "llama.cpp v1.1.1 accueille Qwen4-35B-A3B et Amazon Ergo"
+              },
+              "body": {
+                "fr": "La version 1.1.1 de llama.cpp, publiée le 4 décembre 2026, ajoute le support de Qwen4-35B-A3B, d'Amazon-FMR/Ergo (1,1T MoE avec conversion MXFP4), de clef-omni, d'Apertus v1.5 et de MiniCPM5 MoE. La mise à jour introduit également des tâches d'arrière-plan pour l'outil shell intégré dans llama-server, selon <a href=\"https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1\">les notes de version</a>.",
+                "en": "Version 1.1.1 of llama.cpp, released on December 4, 2026, adds support for Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE with MXFP4 conversion), clef-omni, Apertus v1.5 and MiniCPM5 MoE. The update also introduces background tasks for the built-in shell tool in llama-server, according to <a href=\"https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1\">the release notes</a>.",
+                "de": "Die am 4. Dezember 2026 veröffentlichte Version 1.1.1 von llama.cpp fügt Unterstützung für Qwen4-35B-A3B, Amazon-FMR/Ergo (1,1T MoE mit MXFP4-Konvertierung), clef-omni, Apertus v1.5 und MiniCPM5 MoE hinzu. Das Update führt zudem Hintergrundaufgaben für das integrierte Shell-Tool in llama-server ein, so <a href=\"https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1\">die Versionshinweise</a>.",
+                "it": "La versione 1.1.1 di llama.cpp, pubblicata il 4 dicembre 2026, aggiunge il supporto per Qwen4-35B-A3B, Amazon-FMR/Ergo (1,1T MoE con conversione MXFP4), clef-omni, Apertus v1.5 e MiniCPM5 MoE. L'aggiornamento introduce anche task in background per lo strumento shell integrato in llama-server, secondo <a href=\"https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1\">le note di rilascio</a>.",
+                "lmo": "La version 1.1.1 de llama.cpp, publiée le 4 décembre 2026, ajoute le support de Qwen4-35B-A3B, d'Amazon-FMR/Ergo (1,1T MoE avec conversion MXFP4), de clef-omni, d'Apertus v1.5 et de MiniCPM5 MoE. La mise à jour introduit également des tâches d'arrière-plan pour l'outil shell intégré dans llama-server, selon <a href=\"https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1\">les notes de version</a>."
+              },
+              "kicker": {
+                "fr": "Moteur",
+                "en": "Engine",
+                "de": "Engine",
+                "it": "Motore",
+                "lmo": "Moteur"
+              },
+              "urls": [
+                "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "Ollama v0.40.21 intègre Qwen4-35B-A3B",
+                "en": "Ollama v0.40.21 integrates Qwen4-35B-A3B",
+                "de": "Ollama v0.40.21 integriert Qwen4-35B-A3B",
+                "it": "Ollama v0.40.21 integra Qwen4-35B-A3B",
+                "lmo": "Ollama v0.40.21 intègre Qwen4-35B-A3B"
+              },
+              "body": {
+                "fr": "Ollama a publié la version 0.40.21 le 4 décembre 2026, qui rend Qwen4-35B-A3B disponible dès l'installation, confirme <a href=\"https://github.com/ollama/ollama/releases/tag/v0.40.21\">la note de version</a>.",
+                "en": "Ollama released version 0.40.21 on December 4, 2026, which makes Qwen4-35B-A3B available out of the box, confirms <a href=\"https://github.com/ollama/ollama/releases/tag/v0.40.21\">the release notes</a>.",
+                "de": "Ollama hat am 4. Dezember 2026 die Version 0.40.21 veröffentlicht, die Qwen4-35B-A3B ab der Installation verfügbar macht, bestätigt <a href=\"https://github.com/ollama/ollama/releases/tag/v0.40.21\">der Versionshinweis</a>.",
+                "it": "Ollama ha pubblicato la versione 0.40.21 il 4 dicembre 2026, che rende Qwen4-35B-A3B disponibile già all'installazione, conferma <a href=\"https://github.com/ollama/ollama/releases/tag/v0.40.21\">la nota di rilascio</a>.",
+                "lmo": "Ollama a publié la version 0.40.21 le 4 décembre 2026, qui rend Qwen4-35B-A3B disponible dès l'installation, confirme <a href=\"https://github.com/ollama/ollama/releases/tag/v0.40.21\">la note de version</a>."
+              },
+              "kicker": {
+                "fr": "Moteur",
+                "en": "Engine",
+                "de": "Engine",
+                "it": "Motore",
+                "lmo": "Moteur"
+              },
+              "urls": [
+                "https://github.com/ollama/ollama/releases/tag/v0.40.21"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "oMLX 0.8.5 ajoute Qwen4 et un moteur Transformers expérimental",
+                "en": "oMLX 0.8.5 adds Qwen4 and an experimental Transformers engine",
+                "de": "oMLX 0.8.5 fügt Qwen4 und eine experimentelle Transformers-Engine hinzu",
+                "it": "oMLX 0.8.5 aggiunge Qwen4 e un motore Transformers sperimentale",
+                "lmo": "oMLX 0.8.5 ajoute Qwen4 et un moteur Transformers expérimental"
+              },
+              "body": {
+                "fr": "oMLX 0.8.5, publié le 4 décembre 2026, prend en charge les modèles MoE Qwen4 comme Qwen4-35B-A3B, avec MTP Lightning et entrée image. La version introduit également un moteur Transformers expérimental qui permet d'exécuter n'importe quel modèle Hugging Face via PyTorch dans le même serveur, avant même qu'un port MLX n'existe, détaille <a href=\"https://github.com/jundot/omlx/releases/tag/v0.8.5\">la note de version</a>.",
+                "en": "oMLX 0.8.5, released on December 4, 2026, supports Qwen4 MoE models like Qwen4-35B-A3B, with MTP Lightning and image input. The version also introduces an experimental Transformers engine that allows running any Hugging Face model via PyTorch in the same server, even before an MLX port exists, details <a href=\"https://github.com/jundot/omlx/releases/tag/v0.8.5\">the release notes</a>.",
+                "de": "oMLX 0.8.5, veröffentlicht am 4. Dezember 2026, unterstützt die MoE-Modelle Qwen4 wie Qwen4-35B-A3B mit MTP Lightning und Bildeingabe. Die Version führt zudem eine experimentelle Transformers-Engine ein, die es ermöglicht, jedes Hugging-Face-Modell über PyTorch im selben Server auszuführen, noch bevor ein MLX-Port existiert, so <a href=\"https://github.com/jundot/omlx/releases/tag/v0.8.5\">der Versionshinweis</a>.",
+                "it": "oMLX 0.8.5, pubblicato il 4 dicembre 2026, supporta i modelli MoE Qwen4 come Qwen4-35B-A3B, con MTP Lightning e input immagine. La versione introduce anche un motore Transformers sperimentale che permette di eseguire qualsiasi modello Hugging Face tramite PyTorch nello stesso server, prima ancora che esista un porting MLX, dettaglia <a href=\"https://github.com/jundot/omlx/releases/tag/v0.8.5\">la nota di rilascio</a>.",
+                "lmo": "oMLX 0.8.5, publié le 4 décembre 2026, prend en charge les modèles MoE Qwen4 comme Qwen4-35B-A3B, avec MTP Lightning et entrée image. La version introduit également un moteur Transformers expérimental qui permet d'exécuter n'importe quel modèle Hugging Face via PyTorch dans le même serveur, avant même qu'un port MLX n'existe, détaille <a href=\"https://github.com/jundot/omlx/releases/tag/v0.8.5\">la note de version</a>."
+              },
+              "kicker": {
+                "fr": "Moteur",
+                "en": "Engine",
+                "de": "Engine",
+                "it": "Motore",
+                "lmo": "Moteur"
+              },
+              "urls": [
+                "https://github.com/jundot/omlx/releases/tag/v0.8.5"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": {
+        "fr": "La Recherche",
+        "en": "Research",
+        "de": "Die Forschung",
+        "it": "La Ricerca",
+        "lmo": "La Recherche"
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Agents & Raisonnement",
+            "en": "Agents & Reasoning",
+            "de": "Agenten & Reasoning",
+            "it": "Agenti e Ragionamento",
+            "lmo": "Agents & Raisonnement"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "PuzzleMixEscape révèle le fossé entre savoir et faire des modèles multimodaux",
+                "en": "PuzzleMixEscape reveals the knowing-doing gap in multimodal models",
+                "de": "PuzzleMixEscape offenbart die Kluft zwischen Wissen und Handeln bei multimodalen Modellen",
+                "it": "PuzzleMixEscape rivela il divario tra sapere e fare dei modelli multimodali",
+                "lmo": "PuzzleMixEscape révèle le fossé entre savoir et faire des modèles multimodaux"
+              },
+              "body": {
+                "fr": "Un benchmark interactif de 94 niveaux d'escape-game en 3D, PuzzleMixEscape, révèle que les modèles frontière atteignent 81,8 % de taux d'évasion quand les indices sont localisés, mais s'effondrent à 9,1 % quand l'exploration et la résolution de puzzles complexes sont combinées — contre 100 % pour les humains. Les chercheurs proposent CoordMem, une architecture mémoire qui décuple la curation de la sélection d'actions, selon <a href=\"https://huggingface.co/papers/2612.00725\">le papier soumis sur Hugging Face</a> (81 upvotes).",
+                "en": "An interactive benchmark of 94 3D escape-game levels, PuzzleMixEscape, reveals that frontier models achieve an 81.8% escape rate when clues are localized, but collapse to 9.1% when exploration and complex puzzle-solving are combined — compared to 100% for humans. The researchers propose CoordMem, a memory architecture that decouples curation from action selection, according to <a href=\"https://huggingface.co/papers/2612.00725\">the paper submitted on Hugging Face</a> (81 upvotes).",
+                "de": "Ein interaktiver Benchmark mit 94 3D-Escape-Game-Levels, PuzzleMixEscape, zeigt, dass Frontier-Modelle eine Fluchtrate von 81,8 % erreichen, wenn Hinweise lokalisiert sind, aber auf 9,1 % einbrechen, wenn Erkundung und komplexe Rätsellösung kombiniert werden – gegenüber 100 % bei Menschen. Die Forscher schlagen CoordMem vor, eine Gedächtnisarchitektur, die die Aktionsauswahl-Kuration verzehnfacht, so <a href=\"https://huggingface.co/papers/2612.00725\">das auf Hugging Face eingereichte Paper</a> (81 Upvotes).",
+                "it": "Un benchmark interattivo di 94 livelli di escape-game in 3D, PuzzleMixEscape, rivela che i modelli frontiera raggiungono l'81,8% di tasso di fuga quando gli indizi sono localizzati, ma crollano al 9,1% quando l'esplorazione e la risoluzione di puzzle complessi sono combinate — contro il 100% per gli umani. I ricercatori propongono CoordMem, un'architettura di memoria che decuplica la cura della selezione delle azioni, secondo <a href=\"https://huggingface.co/papers/2612.00725\">il paper sottoposto su Hugging Face</a> (81 upvote).",
+                "lmo": "Un benchmark interactif de 94 niveaux d'escape-game en 3D, PuzzleMixEscape, révèle que les modèles frontière atteignent 81,8 % de taux d'évasion quand les indices sont localisés, mais s'effondrent à 9,1 % quand l'exploration et la résolution de puzzles complexes sont combinées — contre 100 % pour les humains. Les chercheurs proposent CoordMem, une architecture mémoire qui décuple la curation de la sélection d'actions, selon <a href=\"https://huggingface.co/papers/2612.00725\">le papier soumis sur Hugging Face</a> (81 upvotes)."
+              },
+              "kicker": {
+                "fr": "Benchmark",
+                "en": "Benchmark",
+                "de": "Benchmark",
+                "it": "Benchmark",
+                "lmo": "Benchmark"
+              },
+              "urls": [
+                "https://huggingface.co/papers/2612.00725"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "CodingDINO apprend à représenter le monde visuel en code par renforcement agentique",
+                "en": "CodingDINO learns to represent the visual world in code through agentic reinforcement learning",
+                "de": "CodingDINO lernt, die visuelle Welt durch agentisches Reinforcement Learning in Code darzustellen",
+                "it": "CodingDINO impara a rappresentare il mondo visivo in codice tramite rinforzo agentico",
+                "lmo": "CodingDINO apprend à représenter le monde visuel en code par renforcement agentique"
+              },
+              "body": {
+                "fr": "Les chercheurs de XPENG AI présentent CodingDINO, un framework d'apprentissage par renforcement agentique qui apprend à un modèle à reconstruire images et vidéos sous forme de programmes exécutables (SVG, HTML, Three.js, Blender). Le modèle rivalise avec Opus 5.5 et GPT-6 Astra sur six benchmarks de vision-vers-code, selon <a href=\"https://huggingface.co/papers/2611.40817\">le papier</a> (18 upvotes).",
+                "en": "Researchers at XPENG AI present CodingDINO, an agentic reinforcement learning framework that teaches a model to reconstruct images and videos as executable programs (SVG, HTML, Three.js, Blender). The model rivals Opus 5.5 and GPT-6 Astra on six vision-to-code benchmarks, according to <a href=\"https://huggingface.co/papers/2611.40817\">the paper</a> (18 upvotes).",
+                "de": "Forscher von XPENG AI präsentieren CodingDINO, ein Framework für agentisches Reinforcement Learning, das einem Modell beibringt, Bilder und Videos als ausführbare Programme (SVG, HTML, Three.js, Blender) zu rekonstruieren. Das Modell konkurriert mit Opus 5.5 und GPT-6 Astra in sechs Vision-to-Code-Benchmarks, so <a href=\"https://huggingface.co/papers/2611.40817\">das Paper</a> (18 Upvotes).",
+                "it": "I ricercatori di XPENG AI presentano CodingDINO, un framework di apprendimento per rinforzo agentico che insegna a un modello a ricostruire immagini e video sotto forma di programmi eseguibili (SVG, HTML, Three.js, Blender). Il modello compete con Opus 5.5 e GPT-6 Astra su sei benchmark di visione-a-codice, secondo <a href=\"https://huggingface.co/papers/2611.40817\">il paper</a> (18 upvote).",
+                "lmo": "Les chercheurs de XPENG AI présentent CodingDINO, un framework d'apprentissage par renforcement agentique qui apprend à un modèle à reconstruire images et vidéos sous forme de programmes exécutables (SVG, HTML, Three.js, Blender). Le modèle rivalise avec Opus 5.5 et GPT-6 Astra sur six benchmarks de vision-vers-code, selon <a href=\"https://huggingface.co/papers/2611.40817\">le papier</a> (18 upvotes)."
+              },
+              "kicker": {
+                "fr": "Représentation",
+                "en": "Representation",
+                "de": "Repräsentation",
+                "it": "Rappresentazione",
+                "lmo": "Représentation"
+              },
+              "urls": [
+                "https://huggingface.co/papers/2611.40817"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Simulation & Mondes",
+            "en": "Simulation & Worlds",
+            "de": "Simulation & Welten",
+            "it": "Simulazione e Mondi",
+            "lmo": "Simulation & Mondes"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "ABot-World-0.5 d'Alibaba pose les bases d'une intelligence physique fiable",
+                "en": "Alibaba's ABot-World-0.5 lays the groundwork for reliable physical intelligence",
+                "de": "ABot-World-0.5 von Alibaba legt Grundlagen für zuverlässige physikalische Intelligenz",
+                "it": "ABot-World-0.5 di Alibaba getta le basi per un'intelligenza fisica affidabile",
+                "lmo": "ABot-World-0.5 d'Alibaba pose les bases d'une intelligence physique fiable"
+              },
+              "body": {
+                "fr": "Alibaba AMAP CV Lab dévoile ABot-World-0.5, un duo de modèles (Iris-5B pour la vidéo conditionnée par l'action, Halo-30B pour la génération audiovisuelle) qui établit comment l'intelligence physique évolue avec les données d'interaction. Passer de 150 000 à 1,2 million d'échantillons double la fiabilité physique, selon <a href=\"https://huggingface.co/papers/2612.05986\">le papier</a> (21 upvotes).",
+                "en": "Alibaba AMAP CV Lab unveils ABot-World-0.5, a pair of models (Iris-5B for action-conditioned video, Halo-30B for audiovisual generation) that establishes how physical intelligence scales with interaction data. Scaling from 150,000 to 1.2 million samples doubles physical reliability, according to <a href=\"https://huggingface.co/papers/2612.05986\">the paper</a> (21 upvotes).",
+                "de": "Das Alibaba AMAP CV Lab enthüllt ABot-World-0.5, ein Duo von Modellen (Iris-5B für aktionsgesteuerte Videoausgabe, Halo-30B für audiovisuelle Generierung), das zeigt, wie sich physikalische Intelligenz mit Interaktionsdaten entwickelt. Der Sprung von 150.000 auf 1,2 Millionen Stichproben verdoppelt die physikalische Zuverlässigkeit, so <a href=\"https://huggingface.co/papers/2612.05986\">das Paper</a> (21 Upvotes).",
+                "it": "Alibaba AMAP CV Lab svela ABot-World-0.5, un duo di modelli (Iris-5B per il video condizionato dall'azione, Halo-30B per la generazione audiovisiva) che stabilisce come l'intelligenza fisica evolve con i dati di interazione. Passare da 150.000 a 1,2 milioni di campioni raddoppia l'affidabilità fisica, secondo <a href=\"https://huggingface.co/papers/2612.05986\">il paper</a> (21 upvote).",
+                "lmo": "Alibaba AMAP CV Lab dévoile ABot-World-0.5, un duo de modèles (Iris-5B pour la vidéo conditionnée par l'action, Halo-30B pour la génération audiovisuelle) qui établit comment l'intelligence physique évolue avec les données d'interaction. Passer de 150 000 à 1,2 million d'échantillons double la fiabilité physique, selon <a href=\"https://huggingface.co/papers/2612.05986\">le papier</a> (21 upvotes)."
+              },
+              "kicker": {
+                "fr": "Modèle du monde",
+                "en": "World Model",
+                "de": "Weltmodell",
+                "it": "Modello del mondo",
+                "lmo": "Modèle du monde"
+              },
+              "urls": [
+                "https://huggingface.co/papers/2612.05986"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": {
+        "fr": "La Communauté & Édito",
+        "en": "Community & Editorial",
+        "de": "Community & Editorial",
+        "it": "La Comunità e l'Editoriale",
+        "lmo": "La Communauté & Édito"
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Industrie & Régulation",
+            "en": "Industry & Regulation",
+            "de": "Industrie & Regulierung",
+            "it": "Industria e Regolamentazione",
+            "lmo": "Industrie & Régulation"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "Jensen Huang confronté à un Sénat américain déterminé, des poursuites pénales envisagées",
+                "en": "Jensen Huang faces a determined US Senate, criminal prosecution considered",
+                "de": "Jensen Huang sieht sich einem entschlossenen US-Senat gegenüber – Strafverfolgung wird erwogen",
+                "it": "Jensen Huang di fronte a un Senato americano determinato, possibili azioni penali",
+                "lmo": "Jensen Huang confronté à un Sénat américain déterminé, des poursuites pénales envisagées"
+              },
+              "body": {
+                "fr": "Le PDG de Nvidia, Jensen Huang, a subi trois heures de questions serrées devant la commission bancaire du Sénat américain le 3 décembre 2026, au sujet du contournement des sanctions sur les puces vers la Chine. La sénatrice Elizabeth Warren a déclaré qu'elle discuterait avec ses collègues d'une éventuelle saisine du ministère de la Justice pour des poursuites pénales, rapporte <a href=\"https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/\">TechCrunch</a>. Huang a reconnu une liaison avec une ancienne cadre dirigeante et a démissionné de Nvidia avant d'être réintégré, selon <a href=\"https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html\">le New York Times</a>.",
+                "en": "Nvidia CEO Jensen Huang endured three hours of tough questioning before the US Senate Banking Committee on December 3, 2026, over the circumvention of chip sanctions against China. Senator Elizabeth Warren said she would discuss with her colleagues a possible referral to the Department of Justice for criminal prosecution, reports <a href=\"https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/\">TechCrunch</a>. Huang acknowledged an affair with a former senior executive and resigned from Nvidia before being reinstated, according to <a href=\"https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html\">The New York Times</a>.",
+                "de": "Der Nvidia-CEO Jensen Huang hat am 3. Dezember 2026 drei Stunden lang scharfen Fragen des Bankenausschusses des US-Senats zur Umgehung von Chip-Sanktionen gegenüber China standgehalten. Senatorin Elizabeth Warren erklärte, sie werde mit ihren Kollegen über eine mögliche Einschaltung des Justizministeriums für Strafverfolgung sprechen, berichtet <a href=\"https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/\">TechCrunch</a>. Huang räumte eine Affäre mit einer ehemaligen Führungskraft ein und trat von Nvidia zurück, bevor er wieder eingesetzt wurde, so <a href=\"https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html\">die New York Times</a>.",
+                "it": "L'amministratore delegato di Nvidia, Jensen Huang, ha subito tre ore di domande serrate davanti alla commissione bancaria del Senato americano il 3 dicembre 2026, riguardo all'elusione delle sanzioni sui chip verso la Cina. La senatrice Elizabeth Warren ha dichiarato che discuterà con i colleghi di un eventuale rinvio al Dipartimento di Giustizia per azioni penali, riporta <a href=\"https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/\">TechCrunch</a>. Huang ha riconosciuto una relazione con un'ex dirigente e si è dimesso da Nvidia prima di essere reintegrato, secondo <a href=\"https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html\">il New York Times</a>.",
+                "lmo": "Le PDG de Nvidia, Jensen Huang, a subi trois heures de questions serrées devant la commission bancaire du Sénat américain le 3 décembre 2026, au sujet du contournement des sanctions sur les puces vers la Chine. La sénatrice Elizabeth Warren a déclaré qu'elle discuterait avec ses collègues d'une éventuelle saisine du ministère de la Justice pour des poursuites pénales, rapporte <a href=\"https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/\">TechCrunch</a>. Huang a reconnu une liaison avec une ancienne cadre dirigeante et a démissionné de Nvidia avant d'être réintégré, selon <a href=\"https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html\">le New York Times</a>."
+              },
+              "kicker": {
+                "fr": "Audition",
+                "en": "Hearing",
+                "de": "Anhörung",
+                "it": "Audizione",
+                "lmo": "Audition"
+              },
+              "urls": [
+                "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+                "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "La cryptographie post-quantique s'accélère : Cloudflare avance son calendrier à 2027",
+                "en": "Post-quantum cryptography accelerates: Cloudflare moves its timeline to 2027",
+                "de": "Post-Quanten-Kryptographie beschleunigt sich: Cloudflare zieht Zeitplan auf 2027 vor",
+                "it": "La crittografia post-quantistica accelera: Cloudflare anticipa la tabella di marcia al 2027",
+                "lmo": "La cryptographie post-quantique s'accélère : Cloudflare avance son calendrier à 2027"
+              },
+              "body": {
+                "fr": "Après un avertissement conjoint de la NSA, de la CISA et de neuf grandes entreprises technologiques, l'agence allemande de cybersécurité BSI pousse également à une migration rapide vers le chiffrement post-quantique. Cloudflare a avancé son calendrier de deux ans, et le marché des cryptomonnaies a perdu environ 100 milliards de dollars en 24 heures, rapporte <a href=\"https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/\">The Decoder</a>.",
+                "en": "After a joint warning from the NSA, CISA and nine major technology companies, Germany's cybersecurity agency BSI is also pushing for a rapid migration to post-quantum encryption. Cloudflare has moved its timeline forward by two years, and the cryptocurrency market lost approximately $100 billion in 24 hours, reports <a href=\"https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/\">The Decoder</a>.",
+                "de": "Nach einer gemeinsamen Warnung von NSA, CISA und neun grossen Technologieunternehmen drängt auch das deutsche Bundesamt für Sicherheit in der Informationstechnik (BSI) auf eine schnelle Migration zur Post-Quanten-Verschlüsselung. Cloudflare hat seinen Zeitplan um zwei Jahre vorgezogen, und der Kryptomarkt verlor innerhalb von 24 Stunden rund 100 Milliarden Dollar, berichtet <a href=\"https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/\">The Decoder</a>.",
+                "it": "Dopo un avvertimento congiunto di NSA, CISA e nove grandi aziende tecnologiche, l'agenzia tedesca di cybersicurezza BSI spinge anch'essa per una migrazione rapida verso la crittografia post-quantistica. Cloudflare ha anticipato la propria tabella di marcia di due anni, e il mercato delle criptovalute ha perso circa 100 miliardi di dollari in 24 ore, riporta <a href=\"https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/\">The Decoder</a>.",
+                "lmo": "Après un avertissement conjoint de la NSA, de la CISA et de neuf grandes entreprises technologiques, l'agence allemande de cybersécurité BSI pousse également à une migration rapide vers le chiffrement post-quantique. Cloudflare a avancé son calendrier de deux ans, et le marché des cryptomonnaies a perdu environ 100 milliards de dollars en 24 heures, rapporte <a href=\"https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/\">The Decoder</a>."
+              },
+              "kicker": {
+                "fr": "Sécurité",
+                "en": "Security",
+                "de": "Sicherheit",
+                "it": "Sicurezza",
+                "lmo": "Sécurité"
+              },
+              "urls": [
+                "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Communauté & Débats",
+            "en": "Community & Debates",
+            "de": "Community & Debatten",
+            "it": "Comunità e Dibattiti",
+            "lmo": "Communauté & Débats"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "« J'ai quitté la Big Tech pour construire avec l'IA » — un ingénieur témoigne",
+                "en": "\"I left Big Tech to build with AI\" — an engineer shares his story",
+                "de": "«Ich habe die Big Tech verlassen, um mit KI zu bauen» – ein Ingenieur berichtet",
+                "it": "«Ho lasciato la Big Tech per costruire con l'IA» — la testimonianza di un ingegnere",
+                "lmo": "« J'ai quitté la Big Tech pour construire avec l'IA » — un ingénieur témoigne"
+              },
+              "body": {
+                "fr": "Un ingénieur en mécanique de 23 ans d'expérience raconte sur Hacker News avoir quitté la Big Tech pour construire un moteur de physique seul avec des agents de codage. En 1 000 sessions et 300 000 lignes de code, les modèles frontière ont rendu obsolète 100 000 lignes de son pipeline, lui permettant de le refactoriser de 89 à 15 étapes. L'histoire a recueilli 618 points et 298 commentaires sur <a href=\"https://news.ycombinator.com/item?id=50754860\">Hacker News</a>.",
+                "en": "A mechanical engineer with 23 years of experience recounts on Hacker News having left Big Tech to build a physics engine alone using coding agents. In 1,000 sessions and 300,000 lines of code, frontier models rendered 100,000 lines of his pipeline obsolete, allowing him to refactor it from 89 to 15 steps. The story garnered 618 points and 298 comments on <a href=\"https://news.ycombinator.com/item?id=50754860\">Hacker News</a>.",
+                "de": "Ein Maschinenbauingenieur mit 23 Jahren Erfahrung erzählt auf Hacker News, wie er die Big Tech verliess, um allein mit Codierungsagenten eine Physik-Engine zu bauen. In 1.000 Sitzungen und 300.000 Zeilen Code machten Frontier-Modelle 100.000 Zeilen seiner Pipeline überflüssig und ermöglichten ihm, sie von 89 auf 15 Schritte zu refaktorisieren. Die Geschichte erzielte 618 Punkte und 298 Kommentare auf <a href=\"https://news.ycombinator.com/item?id=50754860\">Hacker News</a>.",
+                "it": "Un ingegnere meccanico con 23 anni di esperienza racconta su Hacker News di aver lasciato la Big Tech per costruire un motore fisico da solo con agenti di codifica. In 1.000 sessioni e 300.000 righe di codice, i modelli frontiera hanno reso obsolete 100.000 righe della sua pipeline, permettendogli di rifattorizzarla da 89 a 15 fasi. La storia ha raccolto 618 punti e 298 commenti su <a href=\"https://news.ycombinator.com/item?id=50754860\">Hacker News</a>.",
+                "lmo": "Un ingénieur en mécanique de 23 ans d'expérience raconte sur Hacker News avoir quitté la Big Tech pour construire un moteur de physique seul avec des agents de codage. En 1 000 sessions et 300 000 lignes de code, les modèles frontière ont rendu obsolète 100 000 lignes de son pipeline, lui permettant de le refactoriser de 89 à 15 étapes. L'histoire a recueilli 618 points et 298 commentaires sur <a href=\"https://news.ycombinator.com/item?id=50754860\">Hacker News</a>."
+              },
+              "kicker": {
+                "fr": "Témoignage",
+                "en": "Testimonial",
+                "de": "Erfahrungsbericht",
+                "it": "Testimonianza",
+                "lmo": "Témoignage"
+              },
+              "urls": [
+                "https://news.ycombinator.com/item?id=50754860"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "Sebastian Raschka analyse l'écart entre modèles ouverts et propriétaires",
+                "en": "Sebastian Raschka analyzes the gap between open and proprietary models",
+                "de": "Sebastian Raschka analysiert die Kluft zwischen offenen und proprietären Modellen",
+                "it": "Sebastian Raschka analizza il divario tra modelli aperti e proprietari",
+                "lmo": "Sebastian Raschka analyse l'écart entre modèles ouverts et propriétaires"
+              },
+              "body": {
+                "fr": "Le chercheur Sebastian Raschka publie une analyse détaillée de l'écart entre les modèles open-weight et les modèles propriétaires frontière, suscitant 542 commentaires sur <a href=\"https://news.ycombinator.com/item?id=50748168\">Hacker News</a> (682 points). L'article examine les performances relatives sur une variété de benchmarks et de tâches.",
+                "en": "Researcher Sebastian Raschka publishes a detailed analysis of the gap between open-weight and proprietary frontier models, sparking 542 comments on <a href=\"https://news.ycombinator.com/item?id=50748168\">Hacker News</a> (682 points). The article examines relative performance across a variety of benchmarks and tasks.",
+                "de": "Der Forscher Sebastian Raschka veröffentlicht eine detaillierte Analyse der Kluft zwischen Open-Weight-Modellen und proprietären Frontier-Modellen, die 542 Kommentare auf <a href=\"https://news.ycombinator.com/item?id=50748168\">Hacker News</a> (682 Punkte) auslöste. Der Artikel untersucht die relative Leistung in einer Vielzahl von Benchmarks und Aufgaben.",
+                "it": "Il ricercatore Sebastian Raschka pubblica un'analisi dettagliata del divario tra i modelli open-weight e i modelli proprietari frontiera, suscitando 542 commenti su <a href=\"https://news.ycombinator.com/item?id=50748168\">Hacker News</a> (682 punti). L'articolo esamina le prestazioni relative su una varietà di benchmark e task.",
+                "lmo": "Le chercheur Sebastian Raschka publie une analyse détaillée de l'écart entre les modèles open-weight et les modèles propriétaires frontière, suscitant 542 commentaires sur <a href=\"https://news.ycombinator.com/item?id=50748168\">Hacker News</a> (682 points). L'article examine les performances relatives sur une variété de benchmarks et de tâches."
+              },
+              "kicker": {
+                "fr": "Analyse",
+                "en": "Analysis",
+                "de": "Analyse",
+                "it": "Analisi",
+                "lmo": "Analyse"
+              },
+              "urls": [
+                "https://news.ycombinator.com/item?id=50748168"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "Un DeepSeek-V4.1-Flash de 748 milliards de paramètres fonctionne sur une seule RTX 4090",
+                "en": "A 748-billion-parameter DeepSeek-V4.1-Flash runs on a single RTX 4090",
+                "de": "Ein DeepSeek-V4.1-Flash mit 748 Milliarden Parametern läuft auf einer einzigen RTX 4090",
+                "it": "Un DeepSeek-V4.1-Flash da 748 miliardi di parametri funziona su una singola RTX 4090",
+                "lmo": "Un DeepSeek-V4.1-Flash de 748 milliards de paramètres fonctionne sur une seule RTX 4090"
+              },
+              "body": {
+                "fr": "Des chercheurs d'Axel Labs démontrent qu'il est possible d'exécuter le modèle DeepSeek-V4.1-Flash de 748 milliards de paramètres, non modifié, sur une seule carte graphique RTX 4090 grand public, selon <a href=\"https://news.ycombinator.com/item?id=50751970\">la discussion Hacker News</a> (342 points). Une prouesse technique qui repousse les limites de l'inférence locale.",
+                "en": "Researchers at Axel Labs demonstrate that it is possible to run the unmodified 748-billion-parameter DeepSeek-V4.1-Flash model on a single consumer-grade RTX 4090 graphics card, according to <a href=\"https://news.ycombinator.com/item?id=50751970\">the Hacker News discussion</a> (342 points). A technical feat that pushes the boundaries of local inference.",
+                "de": "Forscher von Axel Labs demonstrieren, dass es möglich ist, das unveränderte DeepSeek-V4.1-Flash-Modell mit 748 Milliarden Parametern auf einer einzigen handelsüblichen RTX 4090 Grafikkarte auszuführen, so <a href=\"https://news.ycombinator.com/item?id=50751970\">die Hacker-News-Diskussion</a> (342 Punkte). Eine technische Meisterleistung, die die Grenzen der lokalen Inferenz verschiebt.",
+                "it": "Ricercatori di Axel Labs dimostrano che è possibile eseguire il modello DeepSeek-V4.1-Flash da 748 miliardi di parametri, non modificato, su una singola scheda grafica RTX 4090 consumer, secondo <a href=\"https://news.ycombinator.com/item?id=50751970\">la discussione Hacker News</a> (342 punti). Un'impresa tecnica che spinge i limiti dell'inferenza locale.",
+                "lmo": "Des chercheurs d'Axel Labs démontrent qu'il est possible d'exécuter le modèle DeepSeek-V4.1-Flash de 748 milliards de paramètres, non modifié, sur une seule carte graphique RTX 4090 grand public, selon <a href=\"https://news.ycombinator.com/item?id=50751970\">la discussion Hacker News</a> (342 points). Une prouesse technique qui repousse les limites de l'inférence locale."
+              },
+              "kicker": {
+                "fr": "Optimisation",
+                "en": "Optimization",
+                "de": "Optimierung",
+                "it": "Ottimizzazione",
+                "lmo": "Optimisation"
+              },
+              "urls": [
+                "https://news.ycombinator.com/item?id=50751970"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Éditorial",
+            "en": "Editorial",
+            "de": "Editorial",
+            "it": "Editoriale",
+            "lmo": "Éditorial"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "L'open-weight n'a jamais été aussi compétitif",
+                "en": "Open-weight has never been more competitive",
+                "de": "Open-Weight war noch nie so wettbewerbsfähig",
+                "it": "L'open-weight non è mai stato così competitivo",
+                "lmo": "L'open-weight n'a jamais été aussi compétitif"
+              },
+              "body": {
+                "fr": "La sortie de Qwen4-35B-A3B le 4 décembre 2026 marque un tournant dans la démocratisation de l'accès à l'intelligence artificielle de pointe. Pour la première fois, un modèle open-weight sous licence Apache 2.0 rivalise avec les meilleurs modèles propriétaires sur des benchmarks clés, tout en étant exécutable sur du matériel grand public et en coûtant six fois moins cher à l'usage. Ce n'est pas un accident isolé : la même semaine, Amazon publiait Ergo 1.0, un MoE de 1,1 trillion de paramètres en open-weight, et MiniMax dévoilait M4, un modèle multimodal de 2,74 trillions de paramètres. La convergence est claire : l'écart entre modèles ouverts et propriétaires se réduit à un rythme que peu d'observateurs anticipaient il y a encore six mois. Comme le montre l'analyse de Sebastian Raschka, les modèles ouverts comblent l'écart non pas sur un seul axe, mais sur l'ensemble des dimensions — raisonnement, codage, compréhension visuelle. La question n'est plus de savoir si l'open-weight rattrapera les modèles frontière, mais quand.",
+                "en": "The release of Qwen4-35B-A3B on December 4, 2026 marks a turning point in the democratization of access to cutting-edge artificial intelligence. For the first time, an open-weight model under the Apache 2.0 license rivals the best proprietary models on key benchmarks, while being executable on consumer hardware and costing six times less to use. This is not an isolated accident: the same week, Amazon published Ergo 1.0, a 1.1-trillion-parameter MoE in open-weight, and MiniMax unveiled M4, a 2.74-trillion-parameter multimodal model. The convergence is clear: the gap between open and proprietary models is closing at a pace that few observers anticipated just six months ago. As Sebastian Raschka's analysis shows, open models are closing the gap not on a single axis, but across all dimensions — reasoning, coding, visual understanding. The question is no longer whether open-weight will catch up to frontier models, but when.",
+                "de": "Die Veröffentlichung von Qwen4-35B-A3B am 4. Dezember 2026 markiert einen Wendepunkt in der Demokratisierung des Zugangs zu Spitzen-KI. Erstmals konkurriert ein Open-Weight-Modell unter der Apache-2.0-Lizenz mit den besten proprietären Modellen in wichtigen Benchmarks, während es auf handelsüblicher Hardware ausgeführt werden kann und im Betrieb sechsmal günstiger ist. Dies ist kein Einzelfall: In derselben Woche veröffentlichte Amazon Ergo 1.0, ein Open-Weight-MoE mit 1,1 Billionen Parametern, und MiniMax enthüllte M4, ein multimodales Modell mit 2,74 Billionen Parametern. Die Konvergenz ist klar: Die Kluft zwischen offenen und proprietären Modellen schrumpft in einem Tempo, das vor sechs Monaten nur wenige Beobachter erwartet hätten. Wie Sebastian Raschkas Analyse zeigt, schliessen offene Modelle die Lücke nicht nur in einer Dimension, sondern in allen Bereichen – Reasoning, Codierung, visuelles Verständnis. Die Frage ist nicht mehr, ob Open-Weight die Frontier-Modelle einholen wird, sondern wann.",
+                "it": "L'uscita di Qwen4-35B-A3B il 4 dicembre 2026 segna una svolta nella democratizzazione dell'accesso all'intelligenza artificiale all'avanguardia. Per la prima volta, un modello open-weight sotto licenza Apache 2.0 compete con i migliori modelli proprietari su benchmark chiave, pur essendo eseguibile su hardware consumer e costando sei volte meno all'uso. Non è un incidente isolato: la stessa settimana, Amazon pubblicava Ergo 1.0, un MoE da 1,1 trilioni di parametri in open-weight, e MiniMax svelava M4, un modello multimodale da 2,74 trilioni di parametri. La convergenza è chiara: il divario tra modelli aperti e proprietari si riduce a un ritmo che pochi osservatori anticipavano solo sei mesi fa. Come mostra l'analisi di Sebastian Raschka, i modelli aperti colmano il divario non su un singolo asse, ma su tutte le dimensioni — ragionamento, codifica, comprensione visiva. La questione non è più se l'open-weight raggiungerà i modelli frontiera, ma quando.",
+                "lmo": "La sortie de Qwen4-35B-A3B le 4 décembre 2026 marque un tournant dans la démocratisation de l'accès à l'intelligence artificielle de pointe. Pour la première fois, un modèle open-weight sous licence Apache 2.0 rivalise avec les meilleurs modèles propriétaires sur des benchmarks clés, tout en étant exécutable sur du matériel grand public et en coûtant six fois moins cher à l'usage. Ce n'est pas un accident isolé : la même semaine, Amazon publiait Ergo 1.0, un MoE de 1,1 trillion de paramètres en open-weight, et MiniMax dévoilait M4, un modèle multimodal de 2,74 trillions de paramètres. La convergence est claire : l'écart entre modèles ouverts et propriétaires se réduit à un rythme que peu d'observateurs anticipaient il y a encore six mois. Comme le montre l'analyse de Sebastian Raschka, les modèles ouverts comblent l'écart non pas sur un seul axe, mais sur l'ensemble des dimensions — raisonnement, codage, compréhension visuelle. La question n'est plus de savoir si l'open-weight rattrapera les modèles frontière, mais quand."
+              },
+              "kicker": {
+                "fr": "Éditorial",
+                "en": "Editorial",
+                "de": "Editorial",
+                "it": "Editoriale",
+                "lmo": "Éditorial"
+              },
+              "urls": [
+                "https://huggingface.co/blog/qwen4"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
