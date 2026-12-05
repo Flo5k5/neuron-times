@@ -1,0 +1,833 @@
+{
+  "schema": "multilingual-v1",
+  "languages": [
+    "fr",
+    "en",
+    "de",
+    "it",
+    "lmo"
+  ],
+  "default_lang": "fr",
+  "edition": {
+    "date_iso": "2026-12-05",
+    "title": {
+      "fr": "The Neuron Times",
+      "en": "The Neuron Times",
+      "de": "The Neuron Times",
+      "it": "The Neuron Times",
+      "lmo": "The Neuron Times"
+    }
+  },
+  "lead": {
+    "paragraphs": [
+      {
+        "fr": "Un article publié le 4 décembre 2026 sur le blog <a href=\"https://an.dywa.ng/ecc.html\">an.dywa.ng</a> affirme qu'un modèle d'IA a redécouvert de façon autonome une attaque cryptographique contre la courbe elliptique P-256 (ECDSA), une vulnérabilité que la National Security Agency (NSA) américaine connaissait depuis 2015 sans l'avoir rendue publique. La découverte, qui a recueilli plus de 845 votes et 586 commentaires sur <a href=\"https://news.ycombinator.com/item?id=50762585\">Hacker News</a>, intervient alors que les agences de sécurité américaines pressent les entreprises d'accélérer leur migration vers la cryptographie post-quantique.",
+        "en": "An article published on December 4, 2026, on the blog <a href=\"https://an.dywa.ng/ecc.html\">an.dywa.ng</a> claims that an AI model autonomously rediscovered a cryptographic attack against the P-256 elliptic curve (ECDSA), a vulnerability the U.S. National Security Agency (NSA) has known about since 2015 without making it public. The discovery, which garnered over 845 votes and 586 comments on <a href=\"https://news.ycombinator.com/item?id=50762585\">Hacker News</a>, comes as U.S. security agencies are pressing companies to accelerate their migration to post-quantum cryptography.",
+        "de": "Ein am 4. Dezember 2026 auf dem Blog <a href=\"https://an.dywa.ng/ecc.html\">an.dywa.ng</a> veröffentlichter Artikel behauptet, dass ein KI-Modell eigenständig einen kryptografischen Angriff gegen die elliptische Kurve P-256 (ECDSA) wiederentdeckt habe – eine Schwachstelle, die der US-amerikanischen National Security Agency (NSA) seit 2015 bekannt war, ohne dass sie diese öffentlich gemacht hatte. Die Entdeckung, die auf <a href=\"https://news.ycombinator.com/item?id=50762585\">Hacker News</a> mehr als 845 Stimmen und 586 Kommentare erhielt, erfolgt zu einem Zeitpunkt, da die US-Sicherheitsbehörden Unternehmen dazu drängen, ihre Migration zur Post-Quanten-Kryptographie zu beschleunigen.",
+        "it": "Un articolo pubblicato il 4 dicembre 2026 sul blog <a href=\"https://an.dywa.ng/ecc.html\">an.dywa.ng</a> afferma che un modello di IA ha riscoperto in modo autonomo un attacco crittografico contro la curva ellittica P-256 (ECDSA), una vulnerabilità che la National Security Agency (NSA) statunitense conosceva dal 2015 senza averla resa pubblica. La scoperta, che ha raccolto oltre 845 voti e 586 commenti su <a href=\"https://news.ycombinator.com/item?id=50762585\">Hacker News</a>, arriva mentre le agenzie di sicurezza americane spingono le imprese ad accelerare la migrazione verso la crittografia post-quantistica.",
+        "lmo": "On articol publicaa el 4 de dicember 2026 sora el blog <a href=\"https://an.dywa.ng/ecc.html\">an.dywa.ng</a> el dis che on modell d'IA l'ha redescovrii de manera autonoma on atacch crittografich contra la curva ellittica P-256 (ECDSA), ona vulnerabilità che la National Security Agency (NSA) americana la conosseva del 2015 senza avèlla fada publega. La descovèrta, che l'ha cataa pussee de 845 vot e 586 coment sora <a href=\"https://news.ycombinator.com/item?id=50762585\">Hacker News</a>, la riva intant che i agenzie de sicurezza americane i pressen i aziend a accelerà la soa migrazion vers la crittografia post-quantistica."
+      },
+      {
+        "fr": "Selon le <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">Financial Times</a>, cité par The Decoder le 4 décembre, des recherches confidentielles menées par OpenAI et Anthropic seraient à l'origine des récentes mises en garde des agences américaines. La NSA aurait demandé aux deux laboratoires de suspendre leurs travaux et de limiter les recherches futures à de petites équipes, craignant que l'IA ne menace les standards cryptographiques actuels plus tôt que prévu. Le même jour, Google a annoncé que <a href=\"https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/\">Chrome bloquera à partir de mars 2027</a> les certificats utilisant des clés ECDSA P-256.",
+        "en": "According to the <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">Financial Times</a>, cited by The Decoder on December 4, confidential research conducted by OpenAI and Anthropic is said to have prompted the recent warnings from U.S. agencies. The NSA reportedly asked both labs to suspend their work and limit future research to small teams, fearing that AI could threaten current cryptographic standards sooner than expected. On the same day, Google announced that <a href=\"https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/\">Chrome will block as of March 2027</a> certificates using ECDSA P-256 keys.",
+        "de": "Laut der <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">Financial Times</a>, zitiert von The Decoder am 4. Dezember, sollen vertrauliche Forschungen von OpenAI und Anthropic der Auslöser für die jüngsten Warnungen der US-Behörden gewesen sein. Die NSA habe die beiden Labore aufgefordert, ihre Arbeiten auszusetzen und künftige Forschungen auf kleine Teams zu beschränken, aus Sorge, dass die KI die aktuellen kryptografischen Standards früher als erwartet gefährden könnte. Am selben Tag gab Google bekannt, dass <a href=\"https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/\">Chrome ab März 2027</a> Zertifikate blockieren wird, die ECDSA-P-256-Schlüssel verwenden.",
+        "it": "Secondo il <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">Financial Times</a>, citato da The Decoder il 4 dicembre, ricerche confidenziali condotte da OpenAI e Anthropic sarebbero all'origine dei recenti avvertimenti delle agenzie americane. La NSA avrebbe chiesto ai due laboratori di sospendere i loro lavori e di limitare le ricerche future a piccoli team, temendo che l'IA possa minacciare gli standard crittografici attuali prima del previsto. Lo stesso giorno, Google ha annunciato che <a href=\"https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/\">Chrome bloccherà a partire da marzo 2027</a> i certificati che utilizzano chiavi ECDSA P-256.",
+        "lmo": "Segond el <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">Financial Times</a>, citaa de The Decoder el 4 de dicember, di ricerch confidenziai menaa de OpenAI e Anthropic i sarien a l'origin di recent avertiment di agenzie americane. La NSA la gh'ha domandaa a duu laboratori de sospend i soeu laurà e de limità i ricerch futuri a picol grup, pagura che l'IA la minaccia i standard crittografich atuai pussee prest del previst. El midem dì, Google l'ha anunziaa che <a href=\"https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/\">Chrome el blocherà de marz 2027</a> i certificaa che doperen ciav ECDSA P-256."
+      }
+    ],
+    "urls": [
+      "https://an.dywa.ng/ecc.html",
+      "https://news.ycombinator.com/item?id=50762585",
+      "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+      "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+      "https://openai.com/index/joint-statement-post-quantum-cryptography"
+    ],
+    "kicker": {
+      "fr": "Cryptographie & IA",
+      "en": "Cryptography & AI",
+      "de": "Kryptographie & KI",
+      "it": "Crittografia & IA",
+      "lmo": "Crittografia & IA"
+    },
+    "headline": {
+      "fr": "Une IA redécouvre une attaque cryptographique que la NSA connaissait depuis 2015",
+      "en": "AI Rediscovers a Cryptographic Attack the NSA Has Known Since 2015",
+      "de": "Eine KI entdeckt einen kryptografischen Angriff wieder, den die NSA seit 2015 kannte",
+      "it": "Un'IA riscopre un attacco crittografico che la NSA conosceva dal 2015",
+      "lmo": "On'IA la redescovriss on atacch crittografich che la NSA la conosseva del 2015"
+    },
+    "subdeck": {
+      "fr": "Un modèle d'intelligence artificielle a identifié de manière indépendante une vulnérabilité dans la courbe elliptique P-256, relançant l'urgence de la transition vers la cryptographie post-quantique.",
+      "en": "An artificial intelligence model has independently identified a vulnerability in the P-256 elliptic curve, renewing the urgency of the transition to post-quantum cryptography.",
+      "de": "Ein KI-Modell hat unabhängig eine Schwachstelle in der elliptischen Kurve P-256 identifiziert und damit die Dringlichkeit des Übergangs zur Post-Quanten-Kryptographie neu entfacht.",
+      "it": "Un modello di intelligenza artificiale ha identificato in modo indipendente una vulnerabilità nella curva ellittica P-256, rilanciando l'urgenza della transizione verso la crittografia post-quantistica.",
+      "lmo": "On modell de intelligenza artificial l'ha identifiaa de manera independenta ona vulnerabilità in la curva ellittica P-256, relanzand l'urgenza de la transizion vers la crittografia post-quantistica."
+    }
+  },
+  "sidebar": [
+    {
+      "headline": {
+        "fr": "OpenAI manque son objectif de revenus de près de 20 %",
+        "en": "OpenAI Misses Revenue Target by Nearly 20%",
+        "de": "OpenAI verfehlt eigene Umsatzprognose um fast 20 Prozent",
+        "it": "OpenAI manca il suo obiettivo di fatturato di quasi il 20%",
+        "lmo": "OpenAI el manca el soeu obietiv de revenuu de quasi el 20%"
+      },
+      "body": {
+        "fr": "Selon un rapport du <a href=\"https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/\">Financial Times</a> relayé par The Decoder le 4 décembre, le chiffre d'affaires annualisé d'OpenAI stagne à 50 milliards de dollars, manquant ses prévisions internes de près de 20 %. <a href=\"https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/\">TechCrunch</a> confirme que la croissance est atone depuis un trimestre, en partie à cause du lancement mitigé de GPT-6.2. Pendant ce temps, Anthropic a levé 81 milliards de dollars lors de son introduction en Bourse.",
+        "en": "According to a report from the <a href=\"https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/\">Financial Times</a> relayed by The Decoder on December 4, OpenAI's annualized revenue is stagnating at $50 billion, missing its internal forecasts by nearly 20%. <a href=\"https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/\">TechCrunch</a> confirms that growth has been flat for a quarter, partly due to the lackluster launch of GPT-6.2. Meanwhile, Anthropic raised $81 billion in its initial public offering.",
+        "de": "Laut einem Bericht der <a href=\"https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/\">Financial Times</a>, den The Decoder am 4. Dezember aufgriff, stagniert der annualisierte Umsatz von OpenAI bei 50 Milliarden US-Dollar und verfehlt damit die internen Prognosen um fast 20 Prozent. <a href=\"https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/\">TechCrunch</a> bestätigt, dass das Wachstum seit einem Quartal stagniert, was teilweise auf den verhaltenen Start von GPT-6.2 zurückzuführen ist. Unterdessen hat Anthropic bei seinem Börsengang 81 Milliarden US-Dollar eingenommen.",
+        "it": "Secondo un rapporto del <a href=\"https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/\">Financial Times</a> ripreso da The Decoder il 4 dicembre, il fatturato annualizzato di OpenAI ristagna a 50 miliardi di dollari, mancando le sue previsioni interne di quasi il 20%. <a href=\"https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/\">TechCrunch</a> conferma che la crescita è piatta da un trimestre, in parte a causa del lancio mediocre di GPT-6.2. Nel frattempo, Anthropic ha raccolto 81 miliardi di dollari durante la sua offerta pubblica iniziale.",
+        "lmo": "Segond on rapport del <a href=\"https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/\">Financial Times</a> relaa de The Decoder el 4 de dicember, el cifher d'affar annualizzaa d'OpenAI el stagna a 50 miliard de dollar, mancand i soeu prevision interni de quasi el 20%. <a href=\"https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/\">TechCrunch</a> el conferma che la crescita l'è atona de on trimester, in part a causa del lanzament minga riessii de GPT-6.2. Intant, Anthropic l'ha levaa 81 miliard de dollar in la soa introduzion in Borsa."
+      },
+      "tag": {
+        "fr": "Business",
+        "en": "Business",
+        "de": "Business",
+        "it": "Business",
+        "lmo": "Business"
+      },
+      "wire": {
+        "fr": "From the Wires — 2026-12-04",
+        "en": "From the Wires — 2026-12-04",
+        "de": "From the Wires — 2026-12-04",
+        "it": "Dalle agenzie — 2026-12-04",
+        "lmo": "From the Wires — 2026-12-04"
+      },
+      "urls": [
+        "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      ]
+    },
+    {
+      "headline": {
+        "fr": "Des recherches confidentielles d'OpenAI et Anthropic à l'origine de l'alerte cryptographique",
+        "en": "Confidential OpenAI and Anthropic Research Behind the Cryptographic Alert",
+        "de": "Vertrauliche Forschungen von OpenAI und Anthropic lösen Krypto-Warnung aus",
+        "it": "Ricerche confidenziali di OpenAI e Anthropic all'origine dell'allerta crittografica",
+        "lmo": "Di ricerch confidenziai d'OpenAI e Anthropic a l'origin de l'alerta crittografica"
+      },
+      "body": {
+        "fr": "Des travaux non publiés d'OpenAI et d'Anthropic ont déclenché les récentes mises en garde des agences américaines sur la menace que l'IA fait peser sur le chiffrement, rapporte le <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">Financial Times</a>. La NSA a demandé aux deux entreprises de suspendre leurs recherches et de limiter les travaux futurs à de petites équipes. Le RSA-2048, largement utilisé, n'est pas encore affecté, mais les modèles d'IA pourraient menacer les standards actuels plus tôt qu'anticipé.",
+        "en": "Unpublished work by OpenAI and Anthropic triggered the recent warnings from U.S. agencies about the threat AI poses to encryption, reports the <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">Financial Times</a>. The NSA asked both companies to suspend their research and limit future work to small teams. RSA-2048, widely used, is not yet affected, but AI models could threaten current standards sooner than anticipated.",
+        "de": "Nicht veröffentlichte Arbeiten von OpenAI und Anthropic haben die jüngsten Warnungen der US-Behörden über die Bedrohung ausgelöst, die KI für die Verschlüsselung darstellt, berichtet die <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">Financial Times</a>. Die NSA forderte beide Unternehmen auf, ihre Forschungen auszusetzen und künftige Arbeiten auf kleine Teams zu beschränken. Der weit verbreitete RSA-2048 ist noch nicht betroffen, doch KI-Modelle könnten die aktuellen Standards früher gefährden als angenommen.",
+        "it": "Lavori non pubblicati di OpenAI e Anthropic hanno innescato i recenti avvertimenti delle agenzie americane sulla minaccia che l'IA rappresenta per la crittografia, riporta il <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">Financial Times</a>. La NSA ha chiesto alle due aziende di sospendere le loro ricerche e di limitare i lavori futuri a piccoli team. L'RSA-2048, ampiamente utilizzato, non è ancora stato compromesso, ma i modelli di IA potrebbero minacciare gli standard attuali prima del previsto.",
+        "lmo": "Di laurà minga publicaa d'OpenAI e d'Anthropic i han innescaa i recent avertiment di agenzie americane sora la menazza che l'IA la fa pesà sora el ciframent, el raporta el <a href=\"https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/\">Financial Times</a>. La NSA la gh'ha domandaa a duu aziend de sospend i soeu ricerch e de limità i laurà futuri a picol grup. El RSA-2048, doperaa in manera larga, l'è anmò minga toccaa, ma i modell d'IA i podarien minaccià i standard atuai pussee prest de quell che l'era staa previst."
+      },
+      "tag": {
+        "fr": "Sécurité",
+        "en": "Security",
+        "de": "Sicherheit",
+        "it": "Sicurezza",
+        "lmo": "Sicurezza"
+      },
+      "wire": {
+        "fr": "From the Wires — 2026-12-04",
+        "en": "From the Wires — 2026-12-04",
+        "de": "From the Wires — 2026-12-04",
+        "it": "Dalle agenzie — 2026-12-04",
+        "lmo": "From the Wires — 2026-12-04"
+      },
+      "urls": [
+        "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+      ]
+    },
+    {
+      "headline": {
+        "fr": "Mistral dévoile Crashtral, un modèle de simulation de crashs automobiles",
+        "en": "Mistral Unveils Crashtral, a Car Crash Simulation Model",
+        "de": "Mistral präsentiert Crashtral, ein Modell zur Simulation von Autounfällen",
+        "it": "Mistral svela Crashtral, un modello di simulazione di incidenti automobilistici",
+        "lmo": "Mistral el desvela Crashtral, on modell de simulazion de crash automobilistich"
+      },
+      "body": {
+        "fr": "Mistral AI a publié le 4 décembre <a href=\"https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/\">Crashtral</a>, un modèle de fondation physique de 1,5 milliard de paramètres capable de prédire la déformation, le stress et la déformation plastique d'un véhicule lors d'un choc frontal. Le fine-tuning nécessite 6,8 à 27 fois moins de simulations qu'un entraînement depuis zéro. Les poids ouverts seront disponibles sur Hugging Face en janvier 2027.",
+        "en": "Mistral AI released on December 4 <a href=\"https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/\">Crashtral</a>, a 1.5-billion-parameter physical foundation model capable of predicting deformation, stress, and plastic strain of a vehicle during a frontal impact. Fine-tuning requires 6.8 to 27 times fewer simulations than training from scratch. Open weights will be available on Hugging Face in January 2027.",
+        "de": "Mistral AI hat am 4. Dezember <a href=\"https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/\">Crashtral</a> veröffentlicht, ein physikalisches Foundation-Modell mit 1,5 Milliarden Parametern, das Verformung, Spannung und plastische Deformation eines Fahrzeugs bei einem Frontaufprall vorhersagen kann. Das Fine-Tuning benötigt 6,8- bis 27-mal weniger Simulationen als ein Training von Grund auf. Die offenen Gewichte werden im Januar 2027 auf Hugging Face verfügbar sein.",
+        "it": "Mistral AI ha pubblicato il 4 dicembre <a href=\"https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/\">Crashtral</a>, un modello foundation fisico da 1,5 miliardi di parametri in grado di prevedere la deformazione, lo stress e la deformazione plastica di un veicolo durante un urto frontale. Il fine-tuning richiede da 6,8 a 27 volte meno simulazioni rispetto a un addestramento da zero. I pesi aperti saranno disponibili su Hugging Face a gennaio 2027.",
+        "lmo": "Mistral AI l'ha publicaa el 4 de dicember <a href=\"https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/\">Crashtral</a>, on modell de fondazion fisegh de 1,5 miliard de parameter bon de predì la deformazion, el stress e la deformazion plastica d'on veicol in d'on choc frontal. El fine-tuning el gh'ha besogn de 6,8 a 27 voeult men de simulazion d'on adestrament de zero. I pes averz i saran disponibil sora Hugging Face in de genar 2027."
+      },
+      "tag": {
+        "fr": "Modèles",
+        "en": "Models",
+        "de": "Modelle",
+        "it": "Modelli",
+        "lmo": "Modell"
+      },
+      "wire": {
+        "fr": "From the Wires — 2026-12-04",
+        "en": "From the Wires — 2026-12-04",
+        "de": "From the Wires — 2026-12-04",
+        "it": "Dalle agenzie — 2026-12-04",
+        "lmo": "From the Wires — 2026-12-04"
+      },
+      "urls": [
+        "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/"
+      ]
+    },
+    {
+      "headline": {
+        "fr": "Anthropic publie une méthodologie pour mesurer les capacités des modèles",
+        "en": "Anthropic Publishes Methodology for Measuring Model Capabilities",
+        "de": "Anthropic veröffentlicht Methodik zur Messung von Modellfähigkeiten",
+        "it": "Anthropic pubblica una metodologia per misurare le capacità dei modelli",
+        "lmo": "Anthropic el publica ona metodologia per misurà i capacità di modell"
+      },
+      "body": {
+        "fr": "Anthropic a publié le 4 décembre un <a href=\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\">cadre de mesure</a> pour évaluer les capacités des modèles d'IA frontière. L'article, qui a recueilli 161 votes sur <a href=\"https://news.ycombinator.com/item?id=50765700\">Hacker News</a>, propose une approche systématique pour « rythmer la frontière » — c'est-à-dire déterminer à quel rythme les capacités des modèles progressent et comment les évaluations doivent s'adapter.",
+        "en": "Anthropic published on December 4 a <a href=\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\">measurement framework</a> for evaluating the capabilities of frontier AI models. The article, which garnered 161 votes on <a href=\"https://news.ycombinator.com/item?id=50765700\">Hacker News</a>, proposes a systematic approach to \"pacing the frontier\" — that is, determining how quickly model capabilities are progressing and how evaluations should adapt.",
+        "de": "Anthropic hat am 4. Dezember einen <a href=\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\">Bewertungsrahmen</a> zur Messung der Fähigkeiten von Frontier-KI-Modellen veröffentlicht. Der Artikel, der auf <a href=\"https://news.ycombinator.com/item?id=50765700\">Hacker News</a> 161 Stimmen erhielt, schlägt einen systematischen Ansatz vor, um die «Frontier zu takten» – also zu bestimmen, wie schnell die Fähigkeiten der Modelle voranschreiten und wie sich die Evaluierungen anpassen müssen.",
+        "it": "Anthropic ha pubblicato il 4 dicembre un <a href=\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\">quadro di misurazione</a> per valutare le capacità dei modelli di IA frontier. L'articolo, che ha raccolto 161 voti su <a href=\"https://news.ycombinator.com/item?id=50765700\">Hacker News</a>, propone un approccio sistematico per «ritmare la frontiera» — ovvero determinare a quale ritmo le capacità dei modelli progrediscono e come le valutazioni devono adattarsi.",
+        "lmo": "Anthropic l'ha publicaa el 4 de dicember on <a href=\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\">quadr de mesura</a> per valutà i capacità di modell d'IA frontiera. L'articol, che l'ha cataa 161 vot sora <a href=\"https://news.ycombinator.com/item?id=50765700\">Hacker News</a>, el propon on aproximazzion sistematega per « ritmà la frontiera » — o ben determinà a che ritmo i capacità di modell i progressen e come i valutazion i gh'haven de adattàss."
+      },
+      "tag": {
+        "fr": "Recherche",
+        "en": "Research",
+        "de": "Forschung",
+        "it": "Ricerca",
+        "lmo": "Ricerca"
+      },
+      "wire": {
+        "fr": "From the Wires — 2026-12-04",
+        "en": "From the Wires — 2026-12-04",
+        "de": "From the Wires — 2026-12-04",
+        "it": "Dalle agenzie — 2026-12-04",
+        "lmo": "From the Wires — 2026-12-04"
+      },
+      "urls": [
+        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "https://news.ycombinator.com/item?id=50765700"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "label": {
+        "fr": "À la Une — Modèles & Frontière",
+        "en": "Front Page — Models & Frontier",
+        "de": "Titelgeschichte — Modelle & Frontier",
+        "it": "In Primo Piano — Modelli & Frontiera",
+        "lmo": "A la Vun — Modell & Frontiera"
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Partenariats & Plateformes",
+            "en": "Partnerships & Platforms",
+            "de": "Partnerschaften & Plattformen",
+            "it": "Partnership & Piattaforme",
+            "lmo": "Partenariaa & Plataform"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "ChatGPT Enterprise déployé dans l'administration californienne",
+                "en": "ChatGPT Enterprise Deployed in California Government",
+                "de": "ChatGPT Enterprise in der kalifornischen Verwaltung eingesetzt",
+                "it": "ChatGPT Enterprise implementato nell'amministrazione californiana",
+                "lmo": "ChatGPT Enterprise desplegaa in l'amministrazion californiana"
+              },
+              "body": {
+                "fr": "OpenAI a annoncé le 4 décembre 2026 un partenariat avec l'État de Californie pour offrir <a href=\"https://openai.com/index/expanding-ai-access-california-government\">ChatGPT Enterprise aux agences publiques</a> éligibles, sans frais de plateforme mensuels par utilisateur et avec une réduction de 50 % sur l'utilisation. Les agences d'État et locales californiennes peuvent désormais demander un devis pour équiper leurs agents publics d'outils d'IA générative, dans le cadre d'un effort plus large de modernisation des services gouvernementaux.",
+                "en": "OpenAI announced on December 4, 2026, a partnership with the State of California to offer <a href=\"https://openai.com/index/expanding-ai-access-california-government\">ChatGPT Enterprise to eligible public agencies</a>, with no monthly platform fees per user and a 50% discount on usage. California state and local agencies can now request a quote to equip their public servants with generative AI tools, as part of a broader effort to modernize government services.",
+                "de": "OpenAI hat am 4. Dezember 2026 eine Partnerschaft mit dem Bundesstaat Kalifornien bekannt gegeben, um berechtigten öffentlichen Stellen <a href=\"https://openai.com/index/expanding-ai-access-california-government\">ChatGPT Enterprise</a> ohne monatliche Plattformgebühren pro Nutzer und mit 50 Prozent Rabatt auf die Nutzung anzubieten. Kalifornische Staats- und Kommunalbehörden können nun ein Angebot anfordern, um ihre öffentlichen Bediensteten mit generativen KI-Werkzeugen auszustatten – im Rahmen einer breiter angelegten Modernisierung der staatlichen Dienstleistungen.",
+                "it": "OpenAI ha annunciato il 4 dicembre 2026 una partnership con lo Stato della California per offrire <a href=\"https://openai.com/index/expanding-ai-access-california-government\">ChatGPT Enterprise alle agenzie pubbliche</a> idonee, senza costi di piattaforma mensili per utente e con una riduzione del 50% sull'utilizzo. Le agenzie statali e locali californiane possono ora richiedere un preventivo per dotare i loro agenti pubblici di strumenti di IA generativa, nell'ambito di uno sforzo più ampio di modernizzazione dei servizi governativi.",
+                "lmo": "OpenAI l'ha anunziaa el 4 de dicember 2026 on partenariaa con el Stat de California per offrì <a href=\"https://openai.com/index/expanding-ai-access-california-government\">ChatGPT Enterprise ai agenzie publeghe</a> eleggibil, senza cost de plataforma mensil per utent e con ona redutzion del 50% sora l'utilizzazion. I agenzie de Stat e locai californian i poden adess domandà on preventiv per equipà i soeu agent publegh d'isterment d'IA generativa, in del quadre d'on sforz pussee largh de modernizzazion di servizzi governativ."
+              },
+              "kicker": {
+                "fr": "OpenAI",
+                "en": "OpenAI",
+                "de": "OpenAI",
+                "it": "OpenAI",
+                "lmo": "OpenAI"
+              },
+              "wire": {
+                "fr": "2026-12-04",
+                "en": "2026-12-04",
+                "de": "2026-12-04",
+                "it": "2026-12-04",
+                "lmo": "2026-12-04"
+              },
+              "urls": [
+                "https://openai.com/index/expanding-ai-access-california-government"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "Sierra accélère son développement avec Codex",
+                "en": "Sierra Accelerates Development with Codex",
+                "de": "Sierra beschleunigt Entwicklung mit Codex",
+                "it": "Sierra accelera il suo sviluppo con Codex",
+                "lmo": "Sierra el accelera el soeu desvilupp con Codex"
+              },
+              "body": {
+                "fr": "L'éditeur de logiciels Sierra a utilisé <a href=\"https://openai.com/business/customer-stories/sierra-internal-ai-codex\">Codex</a>, l'agent de codage d'OpenAI, pour construire et déployer une plateforme interne d'IA en deux jours — un travail qui aurait normalement nécessité trois mois. L'outil aide les employés à trouver des réponses, préparer des réunions, livrer du code et automatiser des flux de travail complexes.",
+                "en": "Software publisher Sierra used <a href=\"https://openai.com/business/customer-stories/sierra-internal-ai-codex\">Codex</a>, OpenAI's coding agent, to build and deploy an internal AI platform in two days — a task that would normally have required three months. The tool helps employees find answers, prepare meetings, deliver code, and automate complex workflows.",
+                "de": "Der Softwareentwickler Sierra hat <a href=\"https://openai.com/business/customer-stories/sierra-internal-ai-codex\">Codex</a>, den KI-Codierungsagenten von OpenAI, genutzt, um in zwei Tagen eine interne KI-Plattform zu entwickeln und bereitzustellen – eine Arbeit, die normalerweise drei Monate in Anspruch genommen hätte. Das Tool hilft Mitarbeitern, Antworten zu finden, Besprechungen vorzubereiten, Code auszuliefern und komplexe Arbeitsabläufe zu automatisieren.",
+                "it": "L'editore di software Sierra ha utilizzato <a href=\"https://openai.com/business/customer-stories/sierra-internal-ai-codex\">Codex</a>, l'agente di codifica di OpenAI, per costruire e distribuire una piattaforma interna di IA in due giorni — un lavoro che normalmente avrebbe richiesto tre mesi. Lo strumento aiuta i dipendenti a trovare risposte, preparare riunioni, consegnare codice e automatizzare flussi di lavoro complessi.",
+                "lmo": "L'editor de software Sierra l'ha doperaa <a href=\"https://openai.com/business/customer-stories/sierra-internal-ai-codex\">Codex</a>, l'agent de codifega d'OpenAI, per costruì e desplegà ona plataforma interna d'IA in duu dì — on laurà che l'avaria normalment besognaa de trii mes. L'isterment el jutta i impiegaa a trovà rispost, preparà reunion, consegnà codegh e automatizzà fluss de laurà compless."
+              },
+              "kicker": {
+                "fr": "OpenAI",
+                "en": "OpenAI",
+                "de": "OpenAI",
+                "it": "OpenAI",
+                "lmo": "OpenAI"
+              },
+              "wire": {
+                "fr": "2026-12-04",
+                "en": "2026-12-04",
+                "de": "2026-12-04",
+                "it": "2026-12-04",
+                "lmo": "2026-12-04"
+              },
+              "urls": [
+                "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": {
+        "fr": "Le Cahier Technique — Harnais, CLI & Moteurs",
+        "en": "The Technical Notebook — Harnesses, CLI & Engines",
+        "de": "Das Technikheft — Evaluierungs-Frameworks, CLI & Engines",
+        "it": "Il Quaderno Tecnico — Harness, CLI & Motori",
+        "lmo": "El Carnet Tecnegh — Harnais, CLI & Motor"
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "CLI & Agents de codage",
+            "en": "CLI & Coding Agents",
+            "de": "CLI & Code-Agenten",
+            "it": "CLI & Agenti di codifica",
+            "lmo": "CLI & Agent de codifega"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "Claude Code v2.1.337 ajoute l'installation de plugins en ligne de commande",
+                "en": "Claude Code v2.1.337 Adds Command-Line Plugin Installation",
+                "de": "Claude Code v2.1.337 fügt Plugin-Installation über die Befehlszeile hinzu",
+                "it": "Claude Code v2.1.337 aggiunge l'installazione di plugin da riga di comando",
+                "lmo": "Claude Code v2.1.337 el gionta l'installazion de plugin in linia de comand"
+              },
+              "body": {
+                "fr": "Anthropic a publié le 4 décembre 2026 la version <a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.337\">v2.1.337</a> de Claude Code. La nouveauté principale est la commande <code>/plugin install</code> qui permet d'installer un plugin directement depuis le terminal en collant une adresse git@, https:// ou un couple owner/repo. La version ajoute également des « picture cards » pour les mods (un bouton peut désormais contenir des éléments Box et Image), et expose <code>built_in</code> dans les détails des serveurs MCP que les hooks reçoivent.",
+                "en": "Anthropic released on December 4, 2026, version <a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.337\">v2.1.337</a> of Claude Code. The main new feature is the <code>/plugin install</code> command, which allows installing a plugin directly from the terminal by pasting a git@, https:// address or an owner/repo pair. The release also adds \"picture cards\" for mods (a button can now contain Box and Image elements), and exposes <code>built_in</code> in the details of MCP servers that hooks receive.",
+                "de": "Anthropic hat am 4. Dezember 2026 die Version <a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.337\">v2.1.337</a> von Claude Code veröffentlicht. Die wichtigste Neuerung ist der Befehl <code>/plugin install</code>, der die Installation eines Plugins direkt über das Terminal ermöglicht, indem eine git@- oder https://-Adresse oder ein owner/repo-Paar eingefügt wird. Die Version fügt zudem «Picture Cards» für Mods hinzu (ein Button kann nun Box- und Image-Elemente enthalten) und gibt <code>built_in</code> in den Details der MCP-Server preis, die die Hooks empfangen.",
+                "it": "Anthropic ha pubblicato il 4 dicembre 2026 la versione <a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.337\">v2.1.337</a> di Claude Code. La novità principale è il comando <code>/plugin install</code> che permette di installare un plugin direttamente dal terminale incollando un indirizzo git@, https:// o una coppia owner/repo. La versione aggiunge anche «picture cards» per i mod (un pulsante può ora contenere elementi Box e Image), ed espone <code>built_in</code> nei dettagli dei server MCP che gli hook ricevono.",
+                "lmo": "Anthropic l'ha publicaa el 4 de dicember 2026 la version <a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.337\">v2.1.337</a> de Claude Code. La novità principal l'è la comand <code>/plugin install</code> che la permet de installà on plugin diretament del terminal incolland on adress git@, https:// o on cobbio owner/repo. La version la gionta anca di « picture cards » per i mod (on botton el pò adess contegnì di element Box e Image), e la esponn <code>built_in</code> in di detali di server MCP che i hook i riceven."
+              },
+              "kicker": {
+                "fr": "Claude Code",
+                "en": "Claude Code",
+                "de": "Claude Code",
+                "it": "Claude Code",
+                "lmo": "Claude Code"
+              },
+              "wire": {
+                "fr": "2026-12-04",
+                "en": "2026-12-04",
+                "de": "2026-12-04",
+                "it": "2026-12-04",
+                "lmo": "2026-12-04"
+              },
+              "urls": [
+                "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "Codex CLI 0.176.0 : une salve de dix mises à jour alpha",
+                "en": "Codex CLI 0.176.0: A Barrage of Ten Alpha Updates",
+                "de": "Codex CLI 0.176.0: Eine Serie von zehn Alpha-Updates",
+                "it": "Codex CLI 0.176.0: una raffica di dieci aggiornamenti alpha",
+                "lmo": "Codex CLI 0.176.0 : ona salva de des metud alfa"
+              },
+              "body": {
+                "fr": "OpenAI a déployé une série de dix versions alpha de <a href=\"https://github.com/openai/codex/releases\">Codex CLI</a> entre le 4 et le 5 décembre 2026, de la 0.176.0-alpha.7 à la 0.176.0-alpha.16. Ces mises à jour rapprochées témoignent d'un rythme de développement intensif sur l'agent de codage, sans détails publics supplémentaires sur les correctifs inclus dans chaque version.",
+                "en": "OpenAI deployed a series of ten alpha versions of <a href=\"https://github.com/openai/codex/releases\">Codex CLI</a> between December 4 and 5, 2026, from 0.176.0-alpha.7 to 0.176.0-alpha.16. These closely spaced updates reflect an intensive development pace on the coding agent, with no additional public details on the fixes included in each release.",
+                "de": "OpenAI hat zwischen dem 4. und 5. Dezember 2026 eine Serie von zehn Alpha-Versionen von <a href=\"https://github.com/openai/codex/releases\">Codex CLI</a> bereitgestellt, von 0.176.0-alpha.7 bis 0.176.0-alpha.16. Diese dicht aufeinanderfolgenden Updates zeugen von einem intensiven Entwicklungstempo beim Codierungsagenten, ohne dass weitere öffentliche Details zu den in jeder Version enthaltenen Korrekturen bekannt gegeben wurden.",
+                "it": "OpenAI ha distribuito una serie di dieci versioni alpha di <a href=\"https://github.com/openai/codex/releases\">Codex CLI</a> tra il 4 e il 5 dicembre 2026, dalla 0.176.0-alpha.7 alla 0.176.0-alpha.16. Questi aggiornamenti ravvicinati testimoniano un ritmo di sviluppo intensivo sull'agente di codifica, senza ulteriori dettagli pubblici sulle correzioni incluse in ogni versione.",
+                "lmo": "OpenAI l'ha desplegaa ona serie de des version alfa de <a href=\"https://github.com/openai/codex/releases\">Codex CLI</a> tra el 4 e el 5 de dicember 2026, de la 0.176.0-alpha.7 a la 0.176.0-alpha.16. Ste metud vesin i testimònien on ritm de desvilupp intensiv sora l'agent de codifega, senza detali publegh suplementari sora i corettiv includuu in ogni version."
+              },
+              "kicker": {
+                "fr": "Codex CLI",
+                "en": "Codex CLI",
+                "de": "Codex CLI",
+                "it": "Codex CLI",
+                "lmo": "Codex CLI"
+              },
+              "wire": {
+                "fr": "2026-12-04/05",
+                "en": "2026-12-04/05",
+                "de": "2026-12-04/05",
+                "it": "2026-12-04/05",
+                "lmo": "2026-12-04/05"
+              },
+              "urls": [
+                "https://github.com/openai/codex/releases"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "OpenCode v2.4.5 : les serveurs MCP survivent aux connexions interrompues",
+                "en": "OpenCode v2.4.5: MCP Servers Survive Disconnected Connections",
+                "de": "OpenCode v2.4.5: MCP-Server überleben unterbrochene Verbindungen",
+                "it": "OpenCode v2.4.5: i server MCP sopravvivono alle connessioni interrotte",
+                "lmo": "OpenCode v2.4.5 : i server MCP i soraviven ai connession interrot"
+              },
+              "body": {
+                "fr": "La version <a href=\"https://github.com/anomalyco/opencode/releases/tag/v2.4.5\">v2.4.5</a> d'OpenCode améliore la résilience des connexions MCP : lorsqu'un serveur MCP tombe, ses outils restent disponibles et se reconnectent automatiquement à l'appel suivant. Une nouvelle interface de questions dans le bureau permet de répondre par clic, touche numérique ou texte libre. Les automations programmées peuvent désormais être déclenchées manuellement.",
+                "en": "Version <a href=\"https://github.com/anomalyco/opencode/releases/tag/v2.4.5\">v2.4.5</a> of OpenCode improves MCP connection resilience: when an MCP server goes down, its tools remain available and automatically reconnect on the next call. A new question interface in the desktop allows answering by click, numeric key, or free text. Scheduled automations can now be triggered manually.",
+                "de": "Die Version <a href=\"https://github.com/anomalyco/opencode/releases/tag/v2.4.5\">v2.4.5</a> von OpenCode verbessert die Ausfallsicherheit von MCP-Verbindungen: Fällt ein MCP-Server aus, bleiben seine Werkzeuge verfügbar und verbinden sich beim nächsten Aufruf automatisch neu. Eine neue Abfrageschnittstelle im Desktop ermöglicht die Beantwortung per Klick, Zifferntaste oder Freitext. Geplante Automatisierungen können nun manuell ausgelöst werden.",
+                "it": "La versione <a href=\"https://github.com/anomalyco/opencode/releases/tag/v2.4.5\">v2.4.5</a> di OpenCode migliora la resilienza delle connessioni MCP: quando un server MCP cade, i suoi strumenti rimangono disponibili e si riconnettono automaticamente alla chiamata successiva. Una nuova interfaccia di domande nel desktop permette di rispondere con clic, tasto numerico o testo libero. Le automazioni programmate possono ora essere attivate manualmente.",
+                "lmo": "La version <a href=\"https://github.com/anomalyco/opencode/releases/tag/v2.4.5\">v2.4.5</a> d'OpenCode la migliora la resilienza di connession MCP : quand on server MCP el casca, i soeu isterment i resten disponibil e i se riconneten automaticament a la ciamada seguenta. Ona noeuva interfaccia de domand in del desche la permet de respond per clic, tocch numeric o test liber. I automazion programa i poden adess vess tiraa manuai."
+              },
+              "kicker": {
+                "fr": "OpenCode",
+                "en": "OpenCode",
+                "de": "OpenCode",
+                "it": "OpenCode",
+                "lmo": "OpenCode"
+              },
+              "wire": {
+                "fr": "2026-12-04",
+                "en": "2026-12-04",
+                "de": "2026-12-04",
+                "it": "2026-12-04",
+                "lmo": "2026-12-04"
+              },
+              "urls": [
+                "https://github.com/anomalyco/opencode/releases/tag/v2.4.5"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Moteurs d'inférence",
+            "en": "Inference Engines",
+            "de": "Inferenz-Engines",
+            "it": "Motori di inferenza",
+            "lmo": "Motor d'inferenza"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "llama.cpp b13004 optimise le MTP pour Qwen4",
+                "en": "llama.cpp b13004 Optimizes MTP for Qwen4",
+                "de": "llama.cpp b13004 optimiert MTP für Qwen4",
+                "it": "llama.cpp b13004 ottimizza il MTP per Qwen4",
+                "lmo": "llama.cpp b13004 el ottimizza el MTP per Qwen4"
+              },
+              "body": {
+                "fr": "La version <a href=\"https://github.com/ggml-org/llama.cpp/releases/tag/b13004\">b13004</a> de llama.cpp, publiée le 5 décembre 2026, améliore le support de Qwen4 avec une optimisation du Multi-Token Prediction (MTP) : le projet <code>eh_proj</code> est désormais traité comme une seule multiplication matricielle sur l'ensemble des flux et des tokens, ce qui devrait améliorer les performances d'inférence pour les modèles de la famille Qwen4.",
+                "en": "Version <a href=\"https://github.com/ggml-org/llama.cpp/releases/tag/b13004\">b13004</a> of llama.cpp, released on December 5, 2026, improves Qwen4 support with an optimization of Multi-Token Prediction (MTP): the <code>eh_proj</code> project is now treated as a single matrix multiplication across all streams and tokens, which should improve inference performance for models in the Qwen4 family.",
+                "de": "Die am 5. Dezember 2026 veröffentlichte Version <a href=\"https://github.com/ggml-org/llama.cpp/releases/tag/b13004\">b13004</a> von llama.cpp verbessert die Unterstützung von Qwen4 mit einer Optimierung der Multi-Token-Vorhersage (MTP): Das Projekt <code>eh_proj</code> wird nun als einzelne Matrixmultiplikation über alle Ströme und Token hinweg behandelt, was die Inferenzleistung für Modelle der Qwen4-Familie verbessern dürfte.",
+                "it": "La versione <a href=\"https://github.com/ggml-org/llama.cpp/releases/tag/b13004\">b13004</a> di llama.cpp, pubblicata il 5 dicembre 2026, migliora il supporto di Qwen4 con un'ottimizzazione del Multi-Token Prediction (MTP): il progetto <code>eh_proj</code> è ora trattato come un'unica moltiplicazione matriciale sull'insieme dei flussi e dei token, il che dovrebbe migliorare le prestazioni di inferenza per i modelli della famiglia Qwen4.",
+                "lmo": "La version <a href=\"https://github.com/ggml-org/llama.cpp/releases/tag/b13004\">b13004</a> de llama.cpp, publicaa el 5 de dicember 2026, la migliora el support de Qwen4 con ona ottimizzazion del Multi-Token Prediction (MTP) : el proget <code>eh_proj</code> l'è adess trataa come ona sola moltiplicazion matriziàl sora l'insemma di fluss e di token, che l'ha de migliorà i performance d'inferenza per i modell de la fameja Qwen4."
+              },
+              "kicker": {
+                "fr": "llama.cpp",
+                "en": "llama.cpp",
+                "de": "llama.cpp",
+                "it": "llama.cpp",
+                "lmo": "llama.cpp"
+              },
+              "wire": {
+                "fr": "2026-12-05",
+                "en": "2026-12-05",
+                "de": "2026-12-05",
+                "it": "2026-12-05",
+                "lmo": "2026-12-05"
+              },
+              "urls": [
+                "https://github.com/ggml-org/llama.cpp/releases/tag/b13004"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "Rapid-MLX 1.1.4 intègre Qwen4 avec MTP natif",
+                "en": "Rapid-MLX 1.1.4 Integrates Qwen4 with Native MTP",
+                "de": "Rapid-MLX 1.1.4 integriert Qwen4 mit nativem MTP",
+                "it": "Rapid-MLX 1.1.4 integra Qwen4 con MTP nativo",
+                "lmo": "Rapid-MLX 1.1.4 el integra Qwen4 con MTP nativ"
+              },
+              "body": {
+                "fr": "La version <a href=\"https://github.com/raullenchai/Rapid-MLX/releases/tag/v1.1.4\">v1.1.4</a> de Rapid-MLX, publiée le 4 décembre 2026, ajoute le support de Qwen4-35B-A3B avec MTP natif activé par défaut. Sur un M3 Ultra, le débit passe de 48 à 59,9 tok/s avec MTP en requête courte. L'effort de raisonnement supporte les niveaux xhigh, high, low et off. Le bureau gagne également le chat temporaire et une bibliothèque d'artefacts.",
+                "en": "Version <a href=\"https://github.com/raullenchai/Rapid-MLX/releases/tag/v1.1.4\">v1.1.4</a> of Rapid-MLX, released on December 4, 2026, adds support for Qwen4-35B-A3B with native MTP enabled by default. On an M3 Ultra, throughput increases from 48 to 59.9 tok/s with MTP on short queries. Reasoning effort supports xhigh, high, low, and off levels. The desktop also gains temporary chat and an artifact library.",
+                "de": "Die am 4. Dezember 2026 veröffentlichte Version <a href=\"https://github.com/raullenchai/Rapid-MLX/releases/tag/v1.1.4\">v1.1.4</a> von Rapid-MLX fügt die Unterstützung von Qwen4-35B-A3B mit standardmäßig aktiviertem nativem MTP hinzu. Auf einem M3 Ultra steigt der Durchsatz mit MTP bei kurzen Abfragen von 48 auf 59,9 Tok/s. Der Reasoning-Aufwand unterstützt die Stufen xhigh, high, low und off. Der Desktop erhält zudem temporären Chat und eine Artefakt-Bibliothek.",
+                "it": "La versione <a href=\"https://github.com/raullenchai/Rapid-MLX/releases/tag/v1.1.4\">v1.1.4</a> di Rapid-MLX, pubblicata il 4 dicembre 2026, aggiunge il supporto di Qwen4-35B-A3B con MTP nativo attivato per impostazione predefinita. Su un M3 Ultra, il throughput passa da 48 a 59,9 tok/s con MTP in richiesta breve. Lo sforzo di ragionamento supporta i livelli xhigh, high, low e off. Il desktop guadagna anche la chat temporanea e una libreria di artefatti.",
+                "lmo": "La version <a href=\"https://github.com/raullenchai/Rapid-MLX/releases/tag/v1.1.4\">v1.1.4</a> de Rapid-MLX, publicaa el 4 de dicember 2026, la gionta el support de Qwen4-35B-A3B con MTP nativ ativaa de default. Sora on M3 Ultra, el debit el passa de 48 a 59,9 tok/s con MTP in domanda curta. L'effort de resonament el supporta i nivell xhigh, high, low e off. El desche el guadagna anca el chat temporani e ona biblioteca d'artefat."
+              },
+              "kicker": {
+                "fr": "Rapid-MLX",
+                "en": "Rapid-MLX",
+                "de": "Rapid-MLX",
+                "it": "Rapid-MLX",
+                "lmo": "Rapid-MLX"
+              },
+              "wire": {
+                "fr": "2026-12-04",
+                "en": "2026-12-04",
+                "de": "2026-12-04",
+                "it": "2026-12-04",
+                "lmo": "2026-12-04"
+              },
+              "urls": [
+                "https://github.com/raullenchai/Rapid-MLX/releases/tag/v1.1.4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": {
+        "fr": "La Recherche — Papers & Laboratoires",
+        "en": "Research — Papers & Labs",
+        "de": "Die Forschung — Papers & Labore",
+        "it": "La Ricerca — Papers & Laboratori",
+        "lmo": "La Ricerca — Papers & Laboratori"
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Agents & Sécurité",
+            "en": "Agents & Security",
+            "de": "Agenten & Sicherheit",
+            "it": "Agenti & Sicurezza",
+            "lmo": "Agent & Sicurezza"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "Lumine 2 termine des jeux AAA complets en temps réel",
+                "en": "Lumine 2 Completes Full AAA Games in Real Time",
+                "de": "Lumine 2 schließt komplette AAA-Spiele in Echtzeit ab",
+                "it": "Lumine 2 completa giochi AAA completi in tempo reale",
+                "lmo": "Lumine 2 el finiss di gioeugh AAA complet in temp real"
+              },
+              "body": {
+                "fr": "Des chercheurs ont publié <a href=\"https://huggingface.co/papers/2612.02332\">Lumine 2</a>, un agent généraliste open-source qui termine des jeux AAA modernes en temps réel à partir des pixels bruts. Entraîné sur 10 000 heures de jeu sur 134 titres, il a terminé Cyberpunk 2077 en 23,7 heures et Marvel's Spider-Man 2 en 23 heures, ainsi que l'extension Phantom Liberty jamais vue durant l'entraînement. L'agent fonctionne sur une seule RTX 5090 grand public.",
+                "en": "Researchers have published <a href=\"https://huggingface.co/papers/2612.02332\">Lumine 2</a>, an open-source generalist agent that completes modern AAA games in real time from raw pixels. Trained on 10,000 hours of gameplay across 134 titles, it completed Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in 23 hours, as well as the Phantom Liberty expansion never seen during training. The agent runs on a single consumer-grade RTX 5090.",
+                "de": "Forscher haben <a href=\"https://huggingface.co/papers/2612.02332\">Lumine 2</a> veröffentlicht, einen universellen Open-Source-Agenten, der moderne AAA-Spiele in Echtzeit anhand roher Pixel abschließt. Trainiert auf 10 000 Stunden Spielzeit aus 134 Titeln, absolvierte er Cyberpunk 2077 in 23,7 Stunden und Marvel's Spider-Man 2 in 23 Stunden, sowie die während des Trainings nie gesehene Erweiterung Phantom Liberty. Der Agent läuft auf einer einzigen handelsüblichen RTX 5090.",
+                "it": "Dei ricercatori hanno pubblicato <a href=\"https://huggingface.co/papers/2612.02332\">Lumine 2</a>, un agente generalista open-source che completa giochi AAA moderni in tempo reale a partire dai pixel grezzi. Addestrato su 10.000 ore di gioco su 134 titoli, ha completato Cyberpunk 2077 in 23,7 ore e Marvel's Spider-Man 2 in 23 ore, così come l'espansione Phantom Liberty mai vista durante l'addestramento. L'agente funziona su una singola RTX 5090 consumer.",
+                "lmo": "Di ricercator i han publicaa <a href=\"https://huggingface.co/papers/2612.02332\">Lumine 2</a>, on agent generalista open-source che el finiss di gioeugh AAA modern in temp real a partì di pixel brutt. Adestrà sora 10 000 ore de gioeugh sora 134 titol, l'ha finii Cyberpunk 2077 in 23,7 ore e Marvel's Spider-Man 2 in 23 ore, insemma a l'estension Phantom Liberty mai vista durant l'adestrament. L'agent el fonziona sora ona sola RTX 5090 grand publegh."
+              },
+              "kicker": {
+                "fr": "Lumine 2",
+                "en": "Lumine 2",
+                "de": "Lumine 2",
+                "it": "Lumine 2",
+                "lmo": "Lumine 2"
+              },
+              "wire": {
+                "fr": "2026-12-04",
+                "en": "2026-12-04",
+                "de": "2026-12-04",
+                "it": "2026-12-04",
+                "lmo": "2026-12-04"
+              },
+              "urls": [
+                "https://huggingface.co/papers/2612.02332"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Génération & Simulation",
+            "en": "Generation & Simulation",
+            "de": "Generierung & Simulation",
+            "it": "Generazione & Simulazione",
+            "lmo": "Generazion & Simulazion"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "FLUNG 8B : un modèle de langage à flot entraîné depuis zéro",
+                "en": "FLUNG 8B: A Flow Language Model Trained from Scratch",
+                "de": "FLUNG 8B: Ein von Grund auf trainiertes Flow-Sprachmodell",
+                "it": "FLUNG 8B: un modello linguistico a flusso addestrato da zero",
+                "lmo": "FLUNG 8B : on modell de lenguagg a fluss adestrà de zero"
+              },
+              "body": {
+                "fr": "Black Forest Labs a publié <a href=\"https://huggingface.co/papers/2612.06003\">FLUNG 8B</a>, un modèle de langage à flot (flow model) entraîné depuis zéro sur environ 1 000 milliards de tokens. Contrairement aux modèles de diffusion discrets, FLUNG préserve sa qualité sous décodage parallèle agressif et peut être distillé pour atteindre des accélérations allant jusqu'à 13×. Le modèle est compétitif avec les modèles de diffusion discrets ouverts en raisonnement mathématique et génération de code.",
+                "en": "Black Forest Labs has published <a href=\"https://huggingface.co/papers/2612.06003\">FLUNG 8B</a>, a flow language model trained from scratch on approximately 1,000 billion tokens. Unlike discrete diffusion models, FLUNG preserves its quality under aggressive parallel decoding and can be distilled to achieve speedups of up to 13×. The model is competitive with open discrete diffusion models in mathematical reasoning and code generation.",
+                "de": "Black Forest Labs hat <a href=\"https://huggingface.co/papers/2612.06003\">FLUNG 8B</a> veröffentlicht, ein Flow-Sprachmodell, das von Grund auf mit etwa 1 000 Milliarden Token trainiert wurde. Im Gegensatz zu diskreten Diffusionsmodellen behält FLUNG seine Qualität unter aggressiver paralleler Dekodierung und kann destilliert werden, um Beschleunigungen von bis zu 13× zu erreichen. Das Modell ist bei mathematischem Denken und Codegenerierung wettbewerbsfähig mit offenen diskreten Diffusionsmodellen.",
+                "it": "Black Forest Labs ha pubblicato <a href=\"https://huggingface.co/papers/2612.06003\">FLUNG 8B</a>, un modello linguistico a flusso (flow model) addestrato da zero su circa 1.000 miliardi di token. A differenza dei modelli di diffusione discreti, FLUNG preserva la sua qualità sotto decodifica parallela aggressiva e può essere distillato per raggiungere accelerazioni fino a 13×. Il modello è competitivo con i modelli di diffusione discreti aperti in ragionamento matematico e generazione di codice.",
+                "lmo": "Black Forest Labs l'ha publicaa <a href=\"https://huggingface.co/papers/2612.06003\">FLUNG 8B</a>, on modell de lenguagg a fluss (flow model) adestrà de zero sora circa 1 000 miliard de token. Al contrari di modell de diffusion discret, FLUNG el conserva la soa qualità sotta decodifega parallela aggressiva e el pò vess distilaa per rivà a accelerazion fina a 13×. El modell l'è competitiv con i modell de diffusion discret averz in resonament matematic e generazion de codegh."
+              },
+              "kicker": {
+                "fr": "Black Forest Labs",
+                "en": "Black Forest Labs",
+                "de": "Black Forest Labs",
+                "it": "Black Forest Labs",
+                "lmo": "Black Forest Labs"
+              },
+              "wire": {
+                "fr": "2026-12-04",
+                "en": "2026-12-04",
+                "de": "2026-12-04",
+                "it": "2026-12-04",
+                "lmo": "2026-12-04"
+              },
+              "urls": [
+                "https://huggingface.co/papers/2612.06003"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": {
+        "fr": "La Communauté & Édito",
+        "en": "Community & Editorial",
+        "de": "Die Community & Editorial",
+        "it": "La Comunità & Editoriale",
+        "lmo": "La Comunità & Editorial"
+      },
+      "sections": [
+        {
+          "title": {
+            "fr": "Industrie & Régulation",
+            "en": "Industry & Regulation",
+            "de": "Industrie & Regulierung",
+            "it": "Industria & Regolamentazione",
+            "lmo": "Industria & Regolazion"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "Nvidia reconnaît des « faiblesses matérielles » dans sa communication interne",
+                "en": "Nvidia Acknowledges 'Material Weaknesses' in Internal Communication",
+                "de": "Nvidia räumt «materielle Schwächen» in der internen Kommunikation ein",
+                "it": "Nvidia riconosce «debolezze materiali» nella sua comunicazione interna",
+                "lmo": "Nvidia la recognoss di « debolezze materiàl » in la soa comunicazion interna"
+              },
+              "body": {
+                "fr": "Dans un <a href=\"https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/\">document déposé auprès de la SEC</a> le 4 décembre 2026, Nvidia a reconnu des « faiblesses matérielles » dans ses contrôles internes et sa communication, expliquant le retard de son rapport trimestriel par un problème de « tone at the top ». Le <a href=\"https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html\">New York Times</a> rapporte que l'entreprise a identifié une série de défaillances. Pendant ce temps, <a href=\"https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html\">la Chine exprime sa sympathie</a> envers Jensen Huang, tandis que les sénateurs américains durcissent leur ton.",
+                "en": "In a <a href=\"https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/\">document filed with the SEC</a> on December 4, 2026, Nvidia acknowledged \"material weaknesses\" in its internal controls and communication, explaining the delay of its quarterly report by a \"tone at the top\" issue. The <a href=\"https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html\">New York Times</a> reports that the company identified a series of failures. Meanwhile, <a href=\"https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html\">China expresses sympathy</a> for Jensen Huang, while U.S. senators harden their tone.",
+                "de": "In einem am 4. Dezember 2026 <a href=\"https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/\">bei der SEC eingereichten Dokument</a> hat Nvidia «materielle Schwächen» in seinen internen Kontrollen und der Kommunikation eingeräumt und die Verzögerung seines Quartalsberichts mit einem Problem des «Tone at the Top» begründet. Die <a href=\"https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html\">New York Times</a> berichtet, dass das Unternehmen eine Reihe von Versäumnissen identifiziert habe. Währenddessen <a href=\"https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html\">zeigt China Mitgefühl</a> für Jensen Huang, während US-Senatoren einen schärferen Ton anschlagen.",
+                "it": "In un <a href=\"https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/\">documento depositato presso la SEC</a> il 4 dicembre 2026, Nvidia ha riconosciuto «debolezze materiali» nei suoi controlli interni e nella comunicazione, spiegando il ritardo del suo rapporto trimestrale con un problema di «tone at the top». Il <a href=\"https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html\">New York Times</a> riporta che l'azienda ha identificato una serie di carenze. Nel frattempo, <a href=\"https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html\">la Cina esprime la sua solidarietà</a> a Jensen Huang, mentre i senatori americani inaspriscono il loro tono.",
+                "lmo": "In d'on <a href=\"https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/\">document depositaa arent a la SEC</a> el 4 de dicember 2026, Nvidia l'ha recognossuu di « debolezze materiàl » in i soeu control intern e la soa comunicazion, spiegand el ritard del soeu rapport trimestral cont on problema de « tone at the top ». El <a href=\"https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html\">New York Times</a> el raporta che l'azienda l'ha identifiaa ona serie de defaillance. Intant, <a href=\"https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html\">la Cina la esprim la soa simpatia</a> invers Jensen Huang, menter i senator american i durezzien el soeu ton."
+              },
+              "kicker": {
+                "fr": "NVIDIA",
+                "en": "NVIDIA",
+                "de": "NVIDIA",
+                "it": "NVIDIA",
+                "lmo": "NVIDIA"
+              },
+              "wire": {
+                "fr": "2026-12-04",
+                "en": "2026-12-04",
+                "de": "2026-12-04",
+                "it": "2026-12-04",
+                "lmo": "2026-12-04"
+              },
+              "urls": [
+                "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+                "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+                "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "L'UE et huit industriels lancent une offensive dans les puces et l'IA industrielle",
+                "en": "EU and Eight Industry Giants Launch Chip and Industrial AI Offensive",
+                "de": "EU und acht Industrieunternehmen starten Offensive bei Chips und industrieller KI",
+                "it": "L'UE e otto aziende lanciano un'offensiva nei chip e nell'IA industriale",
+                "lmo": "L'UE e vot industrial i lanzien on'offensiva in di cip e l'IA industrial"
+              },
+              "body": {
+                "fr": "Lors du Paris Tech Creators Summit, l'Union européenne et huit entreprises — dont ASML, SAP, Siemens et Mistral — ont annoncé le 4 décembre 2026 <a href=\"https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/\">huit projets de puces et d'IA industrielle</a>. Un fabricant de puces financé par l'industrie prévoit ses premiers designs d'ici 2028. Les participants projettent jusqu'à 150 milliards d'euros de production annuelle supplémentaire entre 2030 et 2035.",
+                "en": "At the Paris Tech Creators Summit, the European Union and eight companies — including ASML, SAP, Siemens, and Mistral — announced on December 4, 2026, <a href=\"https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/\">eight chip and industrial AI projects</a>. An industry-funded chip manufacturer plans its first designs by 2028. Participants project up to €150 billion in additional annual production between 2030 and 2035.",
+                "de": "Am Paris Tech Creators Summit haben die Europäische Union und acht Unternehmen – darunter ASML, SAP, Siemens und Mistral – am 4. Dezember 2026 <a href=\"https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/\">acht Projekte für Chips und industrielle KI</a> angekündigt. Ein von der Industrie finanzierter Chip-Hersteller plant die ersten Entwürfe bis 2028. Die Teilnehmer rechnen mit bis zu 150 Milliarden Euro zusätzlicher Jahresproduktion zwischen 2030 und 2035.",
+                "it": "In occasione del Paris Tech Creators Summit, l'Unione europea e otto aziende — tra cui ASML, SAP, Siemens e Mistral — hanno annunciato il 4 dicembre 2026 <a href=\"https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/\">otto progetti di chip e IA industriale</a>. Un produttore di chip finanziato dall'industria prevede i suoi primi design entro il 2028. I partecipanti proiettano fino a 150 miliardi di euro di produzione annuale aggiuntiva tra il 2030 e il 2035.",
+                "lmo": "In del Paris Tech Creators Summit, l'Union europea e vot aziend — compres ASML, SAP, Siemens e Mistral — i han anunziaa el 4 de dicember 2026 <a href=\"https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/\">vot proget de cip e d'IA industrial</a>. On fabricant de cip finanzià de l'industria el preved i soeu prim design d'in chì 2028. I partecipant i progeten fina a 150 miliard de euro de produzion annuala suplementaria tra el 2030 e el 2035."
+              },
+              "kicker": {
+                "fr": "Europe",
+                "en": "Europe",
+                "de": "Europa",
+                "it": "Europa",
+                "lmo": "Europa"
+              },
+              "wire": {
+                "fr": "2026-12-04",
+                "en": "2026-12-04",
+                "de": "2026-12-04",
+                "it": "2026-12-04",
+                "lmo": "2026-12-04"
+              },
+              "urls": [
+                "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "Meta bloque les contenus IA non labellisés sur Instagram",
+                "en": "Meta Blocks Unlabeled AI Content on Instagram",
+                "de": "Meta blockiert nicht gekennzeichnete KI-Inhalte auf Instagram",
+                "it": "Meta blocca i contenuti IA non etichettati su Instagram",
+                "lmo": "Meta el blocca i contegnud IA minga labelizzaa sora Instagram"
+              },
+              "body": {
+                "fr": "Meta a annoncé le 4 décembre 2026 qu'elle <a href=\"https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/\">bloquera les contenus photoréalistes générés par IA non labellisés</a> des recommandations Instagram. L'entreprise étend son obligation de labellisation aux images générées par IA. Les récidivistes verront leur profil entièrement retiré des recommandations. Meta reconnaît toutefois que sa technologie de détection est sujette à erreur.",
+                "en": "Meta announced on December 4, 2026, that it will <a href=\"https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/\">block unlabeled photorealistic AI-generated content</a> from Instagram recommendations. The company is extending its labeling requirement to AI-generated images. Repeat offenders will have their profiles entirely removed from recommendations. Meta acknowledges, however, that its detection technology is prone to error.",
+                "de": "Meta hat am 4. Dezember 2026 angekündigt, dass es <a href=\"https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/\">nicht gekennzeichnete fotorealistische KI-Inhalte aus den Instagram-Empfehlungen</a> ausschließen wird. Das Unternehmen weitet seine Kennzeichnungspflicht auf KI-generierte Bilder aus. Wiederholungstäter werden vollständig aus den Empfehlungen entfernt. Meta räumt jedoch ein, dass seine Erkennungstechnologie fehleranfällig ist.",
+                "it": "Meta ha annunciato il 4 dicembre 2026 che <a href=\"https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/\">bloccherà i contenuti fotorealistici generati dall'IA non etichettati</a> dai consigli di Instagram. L'azienda estende il suo obbligo di etichettatura alle immagini generate dall'IA. I recidivi vedranno il loro profilo completamente rimosso dai consigli. Meta riconosce tuttavia che la sua tecnologia di rilevamento è soggetta a errori.",
+                "lmo": "Meta l'ha anunziaa el 4 de dicember 2026 che la <a href=\"https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/\">blocherà i contegnud fotorealista generaa de IA minga labelizzaa</a> di raccomandazion Instagram. L'azienda la estend la soa obbligazion de labelizzazion a i imagin generaa de IA. I recidiv i vedaran el soeu profill intregh tiraa foeura di raccomandazion. Meta la recognoss però che la soa tecnologia de rilevament l'è sogeta a error."
+              },
+              "kicker": {
+                "fr": "Meta",
+                "en": "Meta",
+                "de": "Meta",
+                "it": "Meta",
+                "lmo": "Meta"
+              },
+              "wire": {
+                "fr": "2026-12-04",
+                "en": "2026-12-04",
+                "de": "2026-12-04",
+                "it": "2026-12-04",
+                "lmo": "2026-12-04"
+              },
+              "urls": [
+                "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Sécurité & Cyber",
+            "en": "Security & Cyber",
+            "de": "Sicherheit & Cyber",
+            "it": "Sicurezza & Cyber",
+            "lmo": "Sicurezza & Cyber"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "DoorDash piraté par des « outils d'IA automatisés »",
+                "en": "DoorDash Hacked by 'Automated AI Tools'",
+                "de": "DoorDash von «automatisierten KI-Werkzeugen» gehackt",
+                "it": "DoorDash hackerato da «strumenti IA automatizzati»",
+                "lmo": "DoorDash piratejaa de « isterment d'IA automatisaa »"
+              },
+              "body": {
+                "fr": "DoorDash a révélé le 4 décembre 2026 une <a href=\"https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach\">violation de données</a> survenue en novembre, exposant les adresses et coordonnées de ses utilisateurs. Selon l'avis publié par l'entreprise, les pirates ont utilisé des « outils d'IA automatisés » pour accéder à ses systèmes. Par ailleurs, le <a href=\"https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html\">New York Times</a> rapporte que la Chine, aidée par l'IA, aurait piraté plusieurs agences américaines dont la CIA et le FBI.",
+                "en": "DoorDash revealed on December 4, 2026, a <a href=\"https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach\">data breach</a> that occurred in November, exposing users' addresses and contact information. According to the notice published by the company, the attackers used \"automated AI tools\" to access its systems. Separately, the <a href=\"https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html\">New York Times</a> reports that China, aided by AI, has hacked several U.S. agencies including the CIA and FBI.",
+                "de": "DoorDash hat am 4. Dezember 2026 eine <a href=\"https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach\">Datenpanne</a> vom November offengelegt, bei der Adressen und Kontaktdaten von Nutzern offengelegt wurden. Laut der Mitteilung des Unternehmens verschafften sich die Angreifer mit «automatisierten KI-Werkzeugen» Zugang zu seinen Systemen. Zudem berichtet die <a href=\"https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html\">New York Times</a>, dass China, unterstützt durch KI, mehrere US-Behörden einschließlich CIA und FBI gehackt haben soll.",
+                "it": "DoorDash ha rivelato il 4 dicembre 2026 una <a href=\"https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach\">violazione dei dati</a> avvenuta a novembre, esponendo gli indirizzi e i recapiti dei suoi utenti. Secondo l'avviso pubblicato dall'azienda, gli hacker hanno utilizzato «strumenti IA automatizzati» per accedere ai suoi sistemi. Inoltre, il <a href=\"https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html\">New York Times</a> riporta che la Cina, aiutata dall'IA, avrebbe hackerato diverse agenzie americane tra cui la CIA e l'FBI.",
+                "lmo": "DoorDash l'ha revelaa el 4 de dicember 2026 ona <a href=\"https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach\">violazion de dat</a> suceduda in november, esponend i adress e i coordinad di soeu utent. Segond l'avis publicaa de l'azienda, i pirata i han doperaa di « isterment d'IA automatisaa » per acced a i soeu sistema. De olter, el <a href=\"https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html\">New York Times</a> el raporta che la Cina, juttada de l'IA, la gh'ha piratejaa pussee agenzie americane compres la CIA e el FBI."
+              },
+              "kicker": {
+                "fr": "Cyberattaque",
+                "en": "Cyberattack",
+                "de": "Cyberangriff",
+                "it": "Cyberattacco",
+                "lmo": "Cyberatacch"
+              },
+              "wire": {
+                "fr": "2026-12-04",
+                "en": "2026-12-04",
+                "de": "2026-12-04",
+                "it": "2026-12-04",
+                "lmo": "2026-12-04"
+              },
+              "urls": [
+                "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+                "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
+              ]
+            },
+            {
+              "headline": {
+                "fr": "Bill Gates prédit une vague de cyberattaques IA sans précédent",
+                "en": "Bill Gates Predicts Unprecedented Wave of AI Cyberattacks",
+                "de": "Bill Gates sagt beispiellose Welle von KI-Cyberangriffen voraus",
+                "it": "Bill Gates prevede un'ondata di cyberattacchi IA senza precedenti",
+                "lmo": "Bill Gates el predì ona vaga de cyberatacch IA senza precedent"
+              },
+              "body": {
+                "fr": "Bill Gates a averti le 4 décembre 2026 qu'une <a href=\"https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/\">vague de cyberattaques alimentées par l'IA</a> va frapper les banques et les hôpitaux avant que le code généré par IA ne puisse les sécuriser. Selon lui, le code IA remplacera le code humain peu sûr d'ici cinq à six ans et restaurera la stabilité de la cybersécurité — mais d'ici là, l'humanité a un problème.",
+                "en": "Bill Gates warned on December 4, 2026, that an <a href=\"https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/\">unprecedented wave of AI-powered cyberattacks</a> will hit banks and hospitals before AI-generated code can secure them. According to him, AI code will replace unsafe human code within five to six years and restore cybersecurity stability — but until then, humanity has a problem.",
+                "de": "Bill Gates hat am 4. Dezember 2026 davor gewarnt, dass eine <a href=\"https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/\">beispiellose Welle von KI-gestützten Cyberangriffen</a> Banken und Krankenhäuser treffen wird, bevor KI-generierter Code sie sichern kann. Seiner Ansicht nach wird KI-Code innerhalb von fünf bis sechs Jahren unsicheren menschlichen Code ersetzen und die Cybersicherheit wieder stabilisieren – aber bis dahin habe die Menschheit ein Problem.",
+                "it": "Bill Gates ha avvertito il 4 dicembre 2026 che un'<a href=\"https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/\">ondata di cyberattacchi alimentati dall'IA</a> colpirà banche e ospedali prima che il codice generato dall'IA possa metterli al sicuro. Secondo lui, il codice IA sostituirà il codice umano insicuro entro cinque o sei anni e ripristinerà la stabilità della cybersicurezza — ma fino ad allora, l'umanità ha un problema.",
+                "lmo": "Bill Gates l'ha avertii el 4 de dicember 2026 che ona <a href=\"https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/\">vaga de cyberatacch alimentada de l'IA</a> la colpirà i banc e i ospedal prima che el codegh generaa de l'IA el poda seguràj. Segond lu, el codegh IA el sostituirà el codegh uman minga segur in d'in chì cinch o ses agn e el restabilirà la stabilità de la cybersicurezza — ma fina a là, l'umanità la gh'ha on problema."
+              },
+              "kicker": {
+                "fr": "Bill Gates",
+                "en": "Bill Gates",
+                "de": "Bill Gates",
+                "it": "Bill Gates",
+                "lmo": "Bill Gates"
+              },
+              "wire": {
+                "fr": "2026-12-04",
+                "en": "2026-12-04",
+                "de": "2026-12-04",
+                "it": "2026-12-04",
+                "lmo": "2026-12-04"
+              },
+              "urls": [
+                "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Édito",
+            "en": "Editorial",
+            "de": "Editorial",
+            "it": "Editoriale",
+            "lmo": "Editorial"
+          },
+          "articles": [
+            {
+              "headline": {
+                "fr": "Le réveil cryptographique",
+                "en": "The Cryptographic Wake-Up Call",
+                "de": "Das kryptografische Erwachen",
+                "it": "Il risveglio crittografico",
+                "lmo": "El dessedament crittografich"
+              },
+              "body": {
+                "fr": "La coïncidence est trop frappante pour être fortuite. Le même jour où l'on apprend qu'une IA a redécouvert une attaque cryptographique que la NSA gardait secrète depuis 2015, des révélations indiquent que les recherches confidentielles d'OpenAI et Anthropic sur la menace que l'IA fait peser sur le chiffrement ont poussé les agences américaines à accélérer la transition post-quantique. Pendant ce temps, Google annonce que Chrome bloquera les certificats P-256 en mars 2027, et huit géants de la tech signent une déclaration commune. La question n'est plus de savoir si l'IA peut briser le chiffrement actuel, mais quand. Et pour la première fois, les preuves s'accumulent que la réponse pourrait être « plus tôt que nous le pensions ». L'industrie et les gouvernements ont jusqu'en 2027 pour repenser les fondations cryptographiques d'Internet. Le compte à rebours a commencé.",
+                "en": "The coincidence is too striking to be accidental. On the same day we learn that an AI has rediscovered a cryptographic attack the NSA had kept secret since 2015, revelations indicate that confidential research by OpenAI and Anthropic on the threat AI poses to encryption has pushed U.S. agencies to accelerate the post-quantum transition. Meanwhile, Google announces that Chrome will block P-256 certificates in March 2027, and eight tech giants sign a joint statement. The question is no longer whether AI can break current encryption, but when. And for the first time, evidence is mounting that the answer could be \"sooner than we thought.\" Industry and governments have until 2027 to rethink the cryptographic foundations of the Internet. The countdown has begun.",
+                "de": "Der Zufall ist zu auffällig, um bloßer Zufall zu sein. Am selben Tag, an dem bekannt wird, dass eine KI einen kryptografischen Angriff wiederentdeckt hat, den die NSA seit 2015 geheim hielt, deuten Enthüllungen darauf hin, dass vertrauliche Forschungen von OpenAI und Anthropic über die Bedrohung, die KI für die Verschlüsselung darstellt, die US-Behörden dazu veranlasst haben, den Post-Quanten-Übergang zu beschleunigen. Gleichzeitig kündigt Google an, dass Chrome im März 2027 P-256-Zertifikate blockieren wird, und acht Technologiegiganten unterzeichnen eine gemeinsame Erklärung. Die Frage ist nicht mehr, ob KI die aktuelle Verschlüsselung brechen kann, sondern wann. Und zum ersten Mal häufen sich die Belege, dass die Antwort «früher als wir dachten» lauten könnte. Industrie und Regierungen haben bis 2027 Zeit, die kryptografischen Grundlagen des Internets neu zu gestalten. Der Countdown läuft.",
+                "it": "La coincidenza è troppo sorprendente per essere casuale. Lo stesso giorno in cui si apprende che un'IA ha riscoperto un attacco crittografico che la NSA teneva segreto dal 2015, rivelazioni indicano che le ricerche confidenziali di OpenAI e Anthropic sulla minaccia che l'IA rappresenta per la crittografia hanno spinto le agenzie americane ad accelerare la transizione post-quantistica. Nel frattempo, Google annuncia che Chrome bloccherà i certificati P-256 a marzo 2027, e otto giganti della tech firmano una dichiarazione comune. La questione non è più se l'IA possa infrangere la crittografia attuale, ma quando. E per la prima volta, le prove si accumulano che la risposta potrebbe essere «prima di quanto pensassimo». L'industria e i governi hanno tempo fino al 2027 per ripensare le fondamenta crittografiche di Internet. Il conto alla rovescia è iniziato.",
+                "lmo": "La coincidenza l'è trop frapanta per vess fortuita. El midem dì che se sa che on'IA l'ha redescovrii on atacch crittografich che la NSA la tegniva segret del 2015, di revelazion i indichen che i ricerch confidenziai d'OpenAI e Anthropic sora la menazza che l'IA la fa pesà sora el ciframent i han spingiuu i agenzie americane a accelerà la transizion post-quantistica. Intant, Google l'anunzia che Chrome el blocherà i certificaa P-256 in de marz 2027, e vot gigant de la tech i firmen ona declarazion comuna. La question l'è pu de savè se l'IA la pò romp el ciframent atuai, ma quand. E per la prima voeulta, i preuv i se accumulen che la risposta la podaria vess « pussee prest de quell che pensavom ». L'industria e i govern i gh'haven fina al 2027 per repensà i fondament crittografich d'Internet. El countdown l'è scominciaa."
+              },
+              "kicker": {
+                "fr": "Éditorial",
+                "en": "Editorial",
+                "de": "Editorial",
+                "it": "Editoriale",
+                "lmo": "Editorial"
+              },
+              "wire": {
+                "fr": "",
+                "en": "",
+                "de": "",
+                "it": "",
+                "lmo": ""
+              },
+              "urls": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
